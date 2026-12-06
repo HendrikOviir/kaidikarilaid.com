@@ -22,12 +22,14 @@ var EV={name:"Naiste õhtu: Usaldan alistuda",dayLine:"Neljapäev, 10. detsember
  stripe55:"https://buy.stripe.com/5kQaEX7hqdMp1Y3gmy2kw0q",stripe888:"STRIPE_LINK_888",stripe1555:"STRIPE_LINK_1555",stripe3x333:"https://buy.stripe.com/fZufZh7hqbEhbyDgmy2kw0g",stripe6x299:"https://buy.stripe.com/00w7sL1X6fUxdGL6LY2kw0f",deadline:"DEADLINE_PLACEHOLDER"};
 </script>
 </head><body>
-<header class="hero"><div class="symw" role="img" aria-label="Floreo"><canvas id="sympro" data-speed="1.8" data-theme="gold" aria-hidden="true"></canvas></div>
-<p class="kick">Kutse ja kõik vajalik tuleb Sinu emailile.</p>
-<div class="ttl"><h1><span class="s">Sinu koht on broneeritud</span><span class="g">Aitäh, oled sees.</span></h1></div>
+<header class="hero ty"><div class="symw" role="img" aria-label="Floreo"><canvas id="sympro" data-speed="1.8" data-theme="gold" aria-hidden="true"></canvas></div>
+<p class="kick" id="kick">Sinu koht on broneeritud.</p>
+<div class="ttl"><h1><span class="s">NAISTE ÕHTU:</span><span class="g">Usaldan alistuda</span></h1></div>
+<img class="typh" src="img/kaidi-kuunlad-v2.jpg" alt="Kaidi Karilaid naiste õhtul" width="1050" height="1400">
 <div class="when"><i></i><span id="wt"></span></div>
 <div class="cd" id="cd" aria-live="off"><div><b id="cdd">0</b><span>päeva</span></div><div><b id="cdh">0</b><span>tundi</span></div><div><b id="cdm">0</b><span>min</span></div><div><b id="cds">0</b><span>sek</span></div></div>
-<div class="nx" id="nxK" hidden><b>Kohapeal Tornis · 22 €</b><p>Neljapäev 10.12 kell 18:00–20:00. Koht kinnitub makse 22 € järel. Aadress: <span id="addr" data-raw="Veetorni 9, Jüri, Rae vald">Veetorni 9, Jüri, Rae vald</span></p><a class="btn" id="pay" target="_blank" rel="noopener" href="#"><span class="roll"><span>Maksa 22 € ja kinnita koht</span><span aria-hidden="true">Maksa 22 € ja kinnita koht</span></span></a></div><div class="nx" id="nxZ" hidden><b>Zoomis · tasuta</b><p>Neljapäev 10.12 kell 19:00–20:00. Zoomi link tuleb ka Sinu emailile.</p><a class="btn" id="zoom" target="_blank" rel="noopener" href="#"><span class="roll"><span>Ava Zoom (algab 19:00)</span><span aria-hidden="true">Ava Zoom (algab 19:00)</span></span></a></div><div class="acts"><a class="btn" id="gcal" target="_blank" rel="noopener" href="#"><span class="roll"><span>Lisa Google kalendrisse</span><span aria-hidden="true">Lisa Google kalendrisse</span></span></a><button class="btn ghost" id="ics" type="button"><span class="roll"><span>Lisa Apple / muu kalendrisse</span><span aria-hidden="true">Lisa Apple / muu kalendrisse</span></span></button><a class="btn ghost" id="skool" target="_blank" rel="noopener" href="#"><span class="roll"><span>Liitu Floreo kogukonnaga</span><span aria-hidden="true">Liitu Floreo kogukonnaga</span></span></a></div>
+<p class="tyinfo" id="nxK" hidden>Makse on tehtud ja Sinu koht Tornis on kinnitatud.<br>Aadress: <span id="addr" data-raw="Veetorni 9, Jüri, Rae vald">Veetorni 9, Jüri, Rae vald</span></p><p class="tyinfo" id="nxZ" hidden>Zoomi link tuleb Sinu emailile.<br>Õhtu algab kell 19:00.</p>
+<div class="acts"><a class="btn" id="gcal" target="_blank" rel="noopener" href="#"><span class="roll"><span>Lisa Google kalendrisse</span><span aria-hidden="true">Lisa Google kalendrisse</span></span></a><button class="btn ghost" id="ics" type="button"><span class="roll"><span>Lisa Apple / muu kalendrisse</span><span aria-hidden="true">Lisa Apple / muu kalendrisse</span></span></button><a class="btn ghost" id="zoom" target="_blank" rel="noopener" href="#" hidden><span class="roll"><span>Ava Zoom (algab 19:00)</span><span aria-hidden="true">Ava Zoom (algab 19:00)</span></span></a><a class="btn ghost" id="skool" target="_blank" rel="noopener" href="#"><span class="roll"><span>Liitu Floreo kogukonnaga</span><span aria-hidden="true">Liitu Floreo kogukonnaga</span></span></a></div>
 <p class="fine">Kui kirja pole, vaata spamikausta.<br>Või kirjuta meile ja saadame lingi.</p>
 </header>
 <footer class="ft"><span class="fb">Floreo - Ma õitsen</span><span><a href="/tingimused.html#privaatsus">Privaatsus</a> · <a href="mailto:kaidi@kaidikarilaid.com">Kontakt</a></span></footer><script src="a/sym-pro.js" defer></script>
@@ -37,8 +39,7 @@ var $=function(x){return document.getElementById(x)};
 function tzOff(ms){var p={};new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Tallinn",year:"numeric",month:"numeric",day:"numeric",hour:"numeric",minute:"numeric",hour12:false}).formatToParts(new Date(ms)).forEach(function(o){p[o.type]=+o.value});return Date.UTC(p.year,p.month-1,p.day,p.hour%24,p.minute)-ms}
 function target(w){var m=w.match(/(\d{1,2})\.(\d{1,2})\.(\d{4})\D+(\d{1,2}):(\d{2})/);if(!m)return null;var g=Date.UTC(+m[3],+m[2]-1,+m[1],+m[4],+m[5]);return g-tzOff(g-tzOff(g))}
 var O=(location.search.match(/[?&]osalus=(kohapeal|zoom)/)||[])[1];if(!O){try{O=sessionStorage.getItem("wb_o")}catch(x){}}
-var kz=O==="zoom",kk=O==="kohapeal";if(!kz)$("nxK").hidden=false;if(!kk)$("nxZ").hidden=false;
-var pay=$("pay");if(pay)pay.href=EV.stripeKohapeal;
+var kz=O==="zoom",kk=O==="kohapeal";if(kk)$("nxK").hidden=false;if(kz){$("nxZ").hidden=false;$("zoom").hidden=false}
 if(kz){EV.target=EV.targetZoom;EV.gcalStart=EV.gcalStartZoom;EV.gcalEnd=EV.gcalEndZoom;EV.dayLine="Neljapäev, 10. detsember";EV.placeLine="Zoomis 19:00–20:00 · tasuta"}else if(kk){EV.placeLine="Tornis kohapeal 18:00–20:00 · 22 €"}
 var w=$("wt");if(w)w.innerHTML="<b>"+EV.dayLine+"</b><small>"+EV.placeLine+"</small>";
 var T=target(EV.target);if(T&&$("cd")){var tick=function(){var s=Math.floor((T-Date.now())/1000);if(s<0){$("cd").classList.remove("on");return}$("cd").classList.add("on");$("cdd").textContent=Math.floor(s/86400);$("cdh").textContent=Math.floor(s%86400/3600);$("cdm").textContent=Math.floor(s%3600/60);$("cds").textContent=s%60};tick();setInterval(tick,1000)}
@@ -50,4 +51,32 @@ px("track","CompleteRegistration");
 document.documentElement.classList.add("rdy");
 })();
 </script><style id="face-5-12">@media(max-width:700px){html body .hero .ttl h1,html body .hero .ttl h1 .s{color:#fff!important;text-shadow:0 1px 3px rgba(0,0,0,.9),0 0 26px rgba(0,0,0,.75)!important}html body .hero .ttl h1 .g{color:#ffb3c0!important;-webkit-text-fill-color:#ffb3c0!important;background:none!important;text-shadow:0 1px 3px rgba(0,0,0,.9),0 0 26px rgba(0,0,0,.75)!important}html body .hero>.kick,html body .hero>.sub,html body .hero .sub{color:#fff!important;opacity:1!important;font-weight:500;text-shadow:0 1px 3px rgba(0,0,0,.9),0 0 22px rgba(0,0,0,.7)!important}}</style>
+<style id="ty-6-12">
+html body{background:#1d0f0c!important}
+html body header.hero.ty{display:flex!important;flex-direction:column!important;align-items:center!important;text-align:center!important;padding:28px 20px 40px!important;background:#1d0f0c!important;min-height:0!important;max-width:none!important}
+html body header.hero.ty>*{position:static!important;transform:none!important;grid-area:auto!important;margin-left:auto!important;margin-right:auto!important}
+html body header.hero.ty .symw{width:56px!important;height:56px!important;margin:0 auto 22px!important}
+html body header.hero.ty .kick{font-size:15px!important;letter-spacing:.02em!important;color:#f3e6d8!important;margin:0 0 18px!important;white-space:normal!important;width:auto!important;max-width:34em}
+html body header.hero.ty .ttl{width:100%!important;max-width:none!important}
+html body header.hero.ty .ttl h1{margin:0 0 26px!important;text-align:center!important;line-height:1.15!important;font-size:clamp(40px,11vw,72px)!important}
+html body header.hero.ty .ttl h1 .s{display:block;font-size:.6em;letter-spacing:.12em;color:#f3e6d8!important}
+html body header.hero.ty .ttl h1 .g{display:block;font-size:.74em;color:#ffb3c0!important;-webkit-text-fill-color:#ffb3c0!important;background:none!important}
+html body header.hero.ty .typh{display:block;width:100vw!important;max-width:none!important;height:auto!important;aspect-ratio:auto!important;margin:0 calc(50% - 50vw) 26px!important;border-radius:0!important;object-fit:cover;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 14%,#000 80%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 14%,#000 80%,transparent 100%)}
+@media(min-width:600px){html body header.hero.ty .typh{width:560px!important;margin:0 auto 30px!important;border-radius:20px!important;-webkit-mask-image:none;mask-image:none}}
+html body header.hero.ty .when{margin:0 auto 22px!important;padding:18px 26px!important;line-height:1.6!important;width:fit-content!important}
+html body header.hero.ty .when>i{display:none!important}
+html body header.hero.ty .when b{display:block;margin-bottom:4px}html body header.hero.ty .when small{display:block}
+html body header.hero.ty .cd{margin:0 auto 22px!important}
+html body header.hero.ty .tyinfo{font-size:15.5px;line-height:1.6;color:#f3e6d8;margin:0 auto 22px;max-width:30em}
+html body header.hero.ty .acts{display:flex!important;flex-direction:column!important;align-items:center!important;gap:12px!important;width:100%!important;max-width:340px!important;margin:0 auto 22px!important}
+html body header.hero.ty .acts .btn{width:100%!important;justify-content:center!important;box-shadow:none!important;animation:none!important}
+html body header.hero.ty .acts .btn:not(.ghost){background:#c8344c!important;background-image:none!important;color:#fff!important;border:0!important}
+html body header.hero.ty .acts .btn:not(.ghost) .roll span{color:#fff!important;-webkit-text-fill-color:#fff!important}
+html body header.hero.ty .acts .btn.ghost{background:transparent!important;background-image:none!important;border:1px solid rgba(243,230,216,.35)!important;color:#f3e6d8!important}
+html body header.hero.ty .acts .btn.ghost .roll span{color:#f3e6d8!important;-webkit-text-fill-color:#f3e6d8!important}
+html body header.hero.ty .acts [hidden]{display:none!important}
+html body header.hero.ty .acts .btn::before,html body header.hero.ty .acts .btn::after{display:none!important;content:none!important}html body header.hero.ty .acts .btn{outline:0!important}html body header.hero.ty .fine{font-size:13px;opacity:.7;margin:6px auto 0}
+html body header.hero.ty::before,html body header.hero.ty::after{display:none!important}
+html body header.hero.ty a#gcal.btn.btn.btn{background:#c8344c!important;background-image:none!important;color:#fff!important;border:0!important}html body header.hero.ty #ics.btn.btn.btn,html body header.hero.ty #skool.btn.btn.btn,html body header.hero.ty #zoom.btn.btn.btn{background:transparent!important;background-image:none!important;border:1px solid rgba(243,230,216,.35)!important}
+</style>
 </body></html>

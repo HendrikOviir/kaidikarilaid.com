@@ -276,7 +276,7 @@ $("go").onclick=function(){var n=$("n").value.trim(),e=$("e").value.trim(),t=$("
  err.textContent="";if($("hp").value){location.href="aitah.html";return}this.disabled=true;px("track","CompleteRegistration");
  if(RECEIVER_URL.indexOf("http")===0){try{fetch(RECEIVER_URL,{method:"POST",mode:"no-cors",keepalive:true,headers:{"Content-Type":"text/plain"},body:JSON.stringify({name:n,email:e,phone:t,consent:new Date().toISOString(),sex:"",osalus:os.value,src:wSrc(),offer:"Naiste õhtu 10.12 · "+os.value,tunnel:TUNNEL})})}catch(x){}}
  if(SENDFOX_FORM.indexOf("http")===0){try{var fd=new URLSearchParams();fd.append("first_name",n.split(" ")[0]);fd.append("email",e);fetch(SENDFOX_FORM,{method:"POST",mode:"no-cors",keepalive:true,body:fd})}catch(x){}}
- try{sessionStorage.setItem("wb_n",n.split(" ")[0]);sessionStorage.setItem("wb_o",os.value)}catch(x){}setTimeout(function(){location.href="aitah.html"+(location.search?location.search+"&":"?")+"osalus="+os.value},1200)};
+ try{sessionStorage.setItem("wb_n",n.split(" ")[0]);sessionStorage.setItem("wb_o",os.value)}catch(x){}setTimeout(function(){if(os.value==="kohapeal"){location.href="https://buy.stripe.com/fZu00j0T26jXbyD1rE2kw0t?prefilled_email="+encodeURIComponent(e);return}location.href="aitah.html"+(location.search?location.search+"&":"?")+"osalus="+os.value},1200)};
 })();
 </script><footer class="ft"><span class="fb">Floreo - Ma õitsen</span><span class="fl"><a href="/tingimused.html#privaatsus">Privaatsus</a><span>·</span><a href="mailto:kaidi@kaidikarilaid.com">Kontakt</a></span></footer><style>/* 5.12 single host centred */.hosts:has(.host:only-child){display:flex!important;justify-content:center!important}</style><style id="evtheme">
 html,html body{background:#fbf2ec!important}
