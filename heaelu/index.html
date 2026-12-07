@@ -262,7 +262,7 @@ function ok(nm){var c=$("card");c.className="card ok";c.innerHTML="";var h=docum
 var T0=Date.now();
 $("go").onclick=function(){var n=$("n").value.trim(),e=$("e").value.trim(),t=$("t").value.trim(),err=$("err");[$("n"),$("e")].forEach(function(x){x.classList.remove("bad")});
  if(!n){$("n").classList.add("bad");err.textContent="Sisesta nimi.";return}if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(e)){$("e").classList.add("bad");err.textContent="Sisesta korrektne email.";return}if(!$("ok1").checked){err.textContent="Palun kinnita linnukesega.";return}
- err.textContent="";if($("hp").value){location.href="aitah.html";return}this.disabled=true;px("track","CompleteRegistration");
+ err.textContent="";if($("hp").value){location.href="aitah.html";return}this.disabled=true;px("track","CompleteRegistration");px("track","Lead");
  if(RECEIVER_URL.indexOf("http")===0){try{fetch(RECEIVER_URL,{method:"POST",mode:"no-cors",keepalive:true,headers:{"Content-Type":"text/plain"},body:JSON.stringify({name:n,email:e,phone:t,consent:new Date().toISOString(),sex:"",src:wSrc(),offer:TUNNEL,tunnel:TUNNEL})})}catch(x){}}
  if(SENDFOX_FORM.indexOf("http")===0){try{var fd=new URLSearchParams();fd.append("first_name",n.split(" ")[0]);fd.append("email",e);fetch(SENDFOX_FORM,{method:"POST",mode:"no-cors",keepalive:true,body:fd})}catch(x){}}
  try{sessionStorage.setItem("wb_n",n.split(" ")[0])}catch(x){}setTimeout(function(){location.href="aitah.html"+location.search},1200)};
