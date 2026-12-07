@@ -47,7 +47,7 @@ var g=$("gcal");if(g)g.href="https://calendar.google.com/calendar/render?action=
 var ic=$("ics");if(ic)ic.onclick=function(){var t="BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Floreo//N//ET\r\nBEGIN:VEVENT\r\nUID:"+EV.uid+"@floreo\r\nDTSTAMP:20261201T000000Z\r\nDTSTART:"+EV.gcalStart+"\r\nDTEND:"+EV.gcalEnd+"\r\nSUMMARY:Floreo · "+EV.name+"\r\nLOCATION:"+EV.address+"\r\nDESCRIPTION:Zoom: "+EV.zoom+"\r\nBEGIN:VALARM\r\nTRIGGER:-PT60M\r\nACTION:DISPLAY\r\nDESCRIPTION:Algab 1 tunni pärast\r\nEND:VALARM\r\nEND:VEVENT\r\nEND:VCALENDAR\r\n";var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([t],{type:"text/calendar"}));a.download="floreo-naisteohtu.ics";document.body.appendChild(a);a.click();a.remove()};
 var z=$("zoom");if(z)z.href=EV.zoom;
 var sk=$("skool");if(sk)sk.href=EV.skool;
-px("track","CompleteRegistration");
+/* 7.12: CompleteRegistration fires once on the form submit (index), not here */
 document.documentElement.classList.add("rdy");
 })();
 </script><style id="face-5-12">@media(max-width:700px){html body .hero .ttl h1,html body .hero .ttl h1 .s{color:#fff!important;text-shadow:0 1px 3px rgba(0,0,0,.9),0 0 26px rgba(0,0,0,.75)!important}html body .hero .ttl h1 .g{color:#ffb3c0!important;-webkit-text-fill-color:#ffb3c0!important;background:none!important;text-shadow:0 1px 3px rgba(0,0,0,.9),0 0 26px rgba(0,0,0,.75)!important}html body .hero>.kick,html body .hero>.sub,html body .hero .sub{color:#fff!important;opacity:1!important;font-weight:500;text-shadow:0 1px 3px rgba(0,0,0,.9),0 0 22px rgba(0,0,0,.7)!important}}</style>
