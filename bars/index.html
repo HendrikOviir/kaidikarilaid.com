@@ -138,7 +138,7 @@ $("go").onclick=function(){var n=$("n").value.trim(),e=$("e").value.trim(),t=$("
  if(!n){$("n").classList.add("bad");err.textContent="Sisesta nimi.";return}if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(e)){$("e").classList.add("bad");err.textContent="Sisesta korrektne email.";return}var V=(document.querySelector('input[name="v"]:checked')||{}).value;if(!V){err.textContent="Vali, kas tuled kohale või osaled online.";return}if(!$("ok1").checked){err.textContent="Palun kinnita linnukesega.";return}
  err.textContent="";if($("hp").value){location.href="aitah.html";return}this.disabled=true;px("track","CompleteRegistration");px("track","Lead");
  if(RECEIVER_URL.indexOf("http")===0){try{fetch(RECEIVER_URL,{method:"POST",mode:"no-cors",keepalive:true,headers:{"Content-Type":"text/plain"},body:JSON.stringify({name:n,email:e,phone:t,consent:new Date().toISOString(),sex:"",src:wSrc(),offer:TUNNEL+" · "+V,tunnel:TUNNEL})})}catch(x){}}
- if(SENDFOX_FORM.indexOf("http")===0){try{var fd=new URLSearchParams();fd.append("first_name",n.split(" ")[0]);fd.append("email",e);fetch(SENDFOX_FORM,{method:"POST",mode:"no-cors",keepalive:true,body:fd})}catch(x){}}
+ if(SENDFOX_FORM.indexOf("http")===0){try{var fd=new URLSearchParams();fd.append("first_name",n.split(" ")[0]);fd.append("email",e);fetch((V==="online")?"https://sendfox.com/form/1yg70y/m566x8":SENDFOX_FORM,{method:"POST",mode:"no-cors",keepalive:true,body:fd})}catch(x){}}
  try{sessionStorage.setItem("wb_n",n.split(" ")[0])}catch(x){}setTimeout(function(){location.href=(V=="kohapeal"&&STRIPE_10.indexOf("http")===0)?STRIPE_10+"?prefilled_email="+encodeURIComponent(e):"aitah.html?v="+V+(location.search?"&"+location.search.slice(1):"")},1200)};
 })();
 </script>
