@@ -7,7 +7,7 @@
  5. [6] Sa ei pea seda välja teenima. / Kuidas avada end küllusele 20 minutiga päevas
 -->
 <html lang="et"><head>
-<style id="boot">html{background:#05090f}html:not(.rdy) body{opacity:0}body{transition:opacity .25s}</style><script>setTimeout(function(){document.documentElement.classList.add("rdy")},1500);document.addEventListener("DOMContentLoaded",function(){requestAnimationFrame(function(){document.documentElement.classList.add("rdy")})})</script>
+<style id="boot">html{background:#05090f}html:not(.rdy) body{opacity:0}body{transition:opacity .25s}.tiles{grid-template-columns:minmax(0,1fr)!important}@media(min-width:860px){.tiles{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:20px!important}}.feat .fc{height:100%}</style><script>setTimeout(function(){document.documentElement.classList.add("rdy")},1500);document.addEventListener("DOMContentLoaded",function(){requestAnimationFrame(function(){document.documentElement.classList.add("rdy")})})</script>
 <!-- Meta Pixel (same dataset as Kompass/AI/Keha). Silent on localhost. Event: InitiateCheckout on Stripe click -->
 <script>
 (function(){var h=location.hostname;
@@ -16,8 +16,8 @@ else{!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.
 window.px=function(){try{fbq.apply(null,arguments)}catch(e){}};px('track','PageView')})();
 </script>
 <meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="dark"><meta name="theme-color" content="#05090f">
-<title>IIRIS · Floreo Aste 1 · Kaidi Karilaid</title>
-<meta name="description" content="IIRIS on Floreo esimene aste: rahamurest küllusesse, Kaidi Karilaidiga.">
+<title>KÜLLUSE KOOD · Floreo · Kaidi Karilaid</title>
+<meta name="description" content="KÜLLUSE KOOD: rahamurest küllusesse, Kaidi Karilaidiga.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Marcellus&display=swap" rel="stylesheet">
 <style>
@@ -307,13 +307,13 @@ html body .vplay:active .pb{transform:scale(.98)}
    <button type="button" class="btn ghost" id="listen" aria-expanded="false">Kuula külluse aktivatsiooni</button>
    <div id="audio" class="audio" hidden></div>
   </div>
-  <aside class="offer" aria-label="IIRIS pakkumine">
-   <span class="lv">Floreo · Aste 1</span>
-   <p class="name">IIRIS</p>
-   <p class="prom">Rahamurest küllusesse.</p>
-   <div class="pz"><s aria-label="Tavahind 88 eurot kuus">88 €/kuu</s><p class="pn"><span class="pa">55 €</span><span class="pp">/kuu</span></p><small>Võid alati loobuda</small></div>
+  <aside class="offer" aria-label="KÜLLUSE KOOD pakkumine">
+   <span class="lv">Floreo</span>
+   <p class="name">KÜLLUSE KOOD</p>
+   <p class="prom">Rahu raha ümber.</p>
+   <div class="pz"><s aria-label="Tavahind 39 eurot">39 €</s><p class="pn"><span class="pa">27 €</span></p><small>Aktivatsiooni kuulajale</small></div>
    <ul class="checks"><li>30 päeva raha tagasi garantii</li><li>Kohene ligipääs</li></ul>
-   <a class="btn buy" href="https://buy.stripe.com/5kQaEX7hqdMp1Y3gmy2kw0q" target="_blank" rel="noopener">Alusta IIRISega täna</a>
+   <a class="btn buy" href="https://buy.stripe.com/eVqaEXcBK9w9auz1rE2kw0y" target="_blank" rel="noopener">Alusta Külluse KOODiga täna</a>
   </aside>
  </div>
 </div></section>
@@ -322,36 +322,30 @@ html body .vplay:active .pb{transform:scale(.98)}
  <h2>Mida sisaldab</h2>
  
  <div class="feat">
-  <article class="fc"><span class="badge">Avaneb kohe</span><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10c3-3 6 3 9 0s6 3 9 0M3 15c3-3 6 3 9 0s6 3 9 0"/></svg></span><h3>Minu Rahu</h3><p>Keha rahuneb ja tunned end taas turvaliselt.</p></article>
-  <article class="fc"><span class="badge">Avaneb kohe</span><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/></svg></span><h3>Minu Raha</h3><p>Näed, kust rahapinge tuleb, ja õpid vastu võtma.</p></article>
-  <article class="fc"><span class="badge soft">3 kuu jooksul</span><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2z"/></svg></span><h3>Aus raha</h3><p>10 osa, igaüks 30 minutit: hakkama saamisest õitsengusse.</p></article>
+  <article class="fc"><span class="badge">Avaneb kohe</span><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/></svg></span><h3>Minu Raha</h3><p>Meistriklass „Vastuvõtmine ja raha”. Näed, kust rahapinge tuleb, ja õpid vastu võtma. Keha rahuneb ja tekib sisemine kindlustunne.</p></article>
+  <article class="fc"><span class="badge">Avaneb kohe</span><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/></svg></span><h3>Raha harjutused</h3><p>„Küsimused teadvuse avardamiseks” ja „Üks samm õitsengusse”. Iga päev väike samm rahu, usalduse ja teadmise poole, et Sul on piisavalt.</p></article>
  </div>
- <p class="pathk">Seejärel uus teema iga 30 päeva</p>
- <ol class="path">
-  <li>Keha</li><li>Suhted</li><li>Energiakeha</li><li>Aktivatsioonid</li><li>Uus reaalsus</li><li>Energia ärkamine</li><li>Ühenduses</li>
- </ol>
 </div></section>
 
 <section class="sec how"><div class="wrap rv">
  <h2>Kuidas see töötab</h2>
  <ol class="steps3">
-  <li><span class="sn">1</span><h3>Liitu</h3><p>55 €/kuu. Saad kohe ligipääsu Floreo kogukonda ja klassiruumi.</p></li>
-  <li><span class="sn">2</span><h3>Alusta Minu Rahu ja Minu Rahaga</h3><p>Meistriklassid, meditatsioonid ja puhastused on kohe avatud, 20 minutit päevas.</p></li>
-  <li><span class="sn">3</span><h3>Kasva iga kuu</h3><p>Uued meistriklassid avanevad 3 kuu jooksul ja kord kuus on live Kaidiga. Võid alati loobuda.</p></li>
+  <li><span class="sn">1</span><h3>Liitu</h3><p>27 €, ühekordne makse. Saad kohe ligipääsu klassiruumi ja FB gruppi RUUM.</p></li>
+  <li><span class="sn">2</span><h3>Alusta Minu Rahaga</h3><p>Meistriklass ja meditatsioon on kohe avatud, 20 minutit päevas.</p></li>
+  <li><span class="sn">3</span><h3>Jätka oma tempos</h3><p>Uued meistriklassid avanevad 3 kuu jooksul.</p></li>
  </ol>
  <ul class="tiles">
   <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H4z"/><path d="M9 20h6M12 16v4"/></svg></span><b>Klassiruum</b><i>Meistriklassid ja harjutused ühes kohas, oma tempos</i></li>
-  <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><path d="M3 19c.8-3 2.8-4.5 5-4.5s4.2 1.5 5 4.5M11 19c.8-3 2.8-4.5 5-4.5s4.2 1.5 5 4.5"/></svg></span><b>Kogukond</b><i>Naised samal teel, jagamine ja toetus</i></li>
-  <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M6.3 6.3a8 8 0 0 0 0 11.4M17.7 6.3a8 8 0 0 1 0 11.4"/></svg></span><b>Live'id</b><i>Kord kuus Kaidiga, salvestus jääb alles</i></li>
+  <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><path d="M3 19c.8-3 2.8-4.5 5-4.5s4.2 1.5 5 4.5M11 19c.8-3 2.8-4.5 5-4.5s4.2 1.5 5 4.5"/></svg></span><b>FB grupp RUUM</b><i>Naised samal teel, jagamine ja toetus</i></li>
   <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg></span><b>Telefonis ja arvutis</b><i>Alati käepärast</i></li>
  </ul>
  <figure class="mock" aria-label="Floreo klassiruum ja kogukond (illustratsioon)">
   <div class="lap"><div class="scr">
-   <div class="mk-top"><span class="mk-logo"><img src="https://kaidikarilaid.com/assets/sym-gold-email-dark.gif" alt="" width="20" height="20" loading="lazy">Floreo</span><span class="mk-tabs"><b>Klassiruum</b><span>Kogukond</span><span>Live</span></span><span class="mk-av">S</span></div>
+   <div class="mk-top"><span class="mk-logo"><img src="https://kaidikarilaid.com/assets/sym-gold-email-dark.gif" alt="" width="20" height="20" loading="lazy">Floreo</span><span class="mk-tabs"><b>Klassiruum</b><span>Kogukond</span></span><span class="mk-av">S</span></div>
    <div class="mk-body">
-    <div class="mk-main"><div class="mk-cont"><span class="mk-pl"></span><span class="mk-ct"><small>Jätka sealt, kus pooleli jäi</small><b>Minu Rahu · 3. osa · Keha rahuneb</b></span><span class="mk-go">Jätka</span></div><p class="mk-h">Klassiruum</p><div class="mk-grid"><div class="mk-c"><div class="mk-th" style="--h:#1d3a5f"><span>Minu Rahu</span></div><div class="mk-cb"><span class="mk-pb"><i style="width:60%"></i></span><span class="mk-pc">60%</span></div></div><div class="mk-c"><div class="mk-th" style="--h:#3a2f1c"><span>Minu Raha</span></div><div class="mk-cb"><span class="mk-pb"><i style="width:35%"></i></span><span class="mk-pc">35%</span></div></div><div class="mk-c"><div class="mk-th" style="--h:#1f3d45"><span>Meditatsioonid</span></div><div class="mk-cb"><span class="mk-pb"><i style="width:80%"></i></span><span class="mk-pc">80%</span></div></div><div class="mk-c"><div class="mk-th" style="--h:#2c2a48"><span>Puhastused</span></div><div class="mk-cb"><span class="mk-pb"><i style="width:20%"></i></span><span class="mk-pc">20%</span></div></div><div class="mk-c lk"><div class="mk-th" style="--h:#3b2a2a"><span>Vastuvõtmise kunst</span></div><div class="mk-cb"><span class="mk-lk"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>3 kuu jooksul</span></div></div><div class="mk-c lk"><div class="mk-th" style="--h:#3a331c"><span>„Aus raha”</span></div><div class="mk-cb"><span class="mk-lk"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>3 kuu jooksul</span></div></div><div class="mk-c lk"><div class="mk-th" style="--h:#1c3340"><span>Minu Keha</span></div><div class="mk-cb"><span class="mk-lk"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>3 kuu jooksul</span></div></div><div class="mk-c lk"><div class="mk-th" style="--h:#33263f"><span>Minu Suhted</span></div><div class="mk-cb"><span class="mk-lk"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>3 kuu jooksul</span></div></div><div class="mk-c lk"><div class="mk-th" style="--h:#203a33"><span>Elu omas väes</span></div><div class="mk-cb"><span class="mk-lk"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>3 kuu jooksul</span></div></div><div class="mk-c lk"><div class="mk-th" style="--h:#2d3550"><span>Usaldus</span></div><div class="mk-cb"><span class="mk-lk"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>3 kuu jooksul</span></div></div></div></div>
-    <aside class="mk-feed"><p class="mk-h">Kogukond <span class="mk-live"><i></i>Live Kaidiga</span></p>
-     <div class="mk-post"><span class="mk-ini g">K</span><div><b>Kaidi</b><p>Tere tulemast! Alusta Minu Rahust, 20 minutit päevas.</p></div></div>
+    <div class="mk-main"><div class="mk-cont"><span class="mk-pl"></span><span class="mk-ct"><small>Jätka sealt, kus pooleli jäi</small><b>Minu Raha · 1. osa</b></span><span class="mk-go">Jätka</span></div><p class="mk-h">Klassiruum</p><div class="mk-grid"><div class="mk-c"><div class="mk-th" style="--h:#3a2f1c"><span>Minu Raha</span></div><div class="mk-cb"><span class="mk-pb"><i style="width:35%"></i></span><span class="mk-pc">35%</span></div></div><div class="mk-c"><div class="mk-th" style="--h:#3a2f1c"><span>Raha harjutused</span></div><div class="mk-cb"><span class="mk-pb"><i style="width:10%"></i></span><span class="mk-pc">10%</span></div></div><div class="mk-c"><div class="mk-th" style="--h:#1f3d45"><span>Meditatsioon</span></div><div class="mk-cb"><span class="mk-pb"><i style="width:80%"></i></span><span class="mk-pc">80%</span></div></div><div class="mk-c lk"><div class="mk-th" style="--h:#3b2a2a"><span>Vastuvõtmise kunst</span></div><div class="mk-cb"><span class="mk-lk"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>3 kuu jooksul</span></div></div><div class="mk-c lk"><div class="mk-th" style="--h:#1c3340"><span>Minu Keha</span></div><div class="mk-cb"><span class="mk-lk"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>3 kuu jooksul</span></div></div><div class="mk-c lk"><div class="mk-th" style="--h:#33263f"><span>Minu Suhted</span></div><div class="mk-cb"><span class="mk-lk"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>3 kuu jooksul</span></div></div><div class="mk-c lk"><div class="mk-th" style="--h:#203a33"><span>Elu omas väes</span></div><div class="mk-cb"><span class="mk-lk"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>3 kuu jooksul</span></div></div><div class="mk-c lk"><div class="mk-th" style="--h:#2d3550"><span>Usaldus</span></div><div class="mk-cb"><span class="mk-lk"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>3 kuu jooksul</span></div></div></div></div>
+    <aside class="mk-feed"><p class="mk-h">Kogukond</p>
+     <div class="mk-post"><span class="mk-ini g">K</span><div><b>Kaidi</b><p>Tere tulemast! Alusta Minu Rahast, 20 minutit päevas.</p></div></div>
      <div class="mk-post"><span class="mk-ini">M.</span><div><b>M.</b><p>Kust on kõige parem alustada?</p></div></div>
      <div class="mk-post"><span class="mk-ini">L.</span><div><b>L.</b><p>Aitäh tänase meditatsiooni eest.</p></div></div>
     </aside>
@@ -373,12 +367,12 @@ html body .vplay:active .pb{transform:scale(.98)}
 <section class="sec"><div class="wrap narrow rv">
  <h2>Küsimused</h2>
  <div class="faq" style="margin-top:30px">
-  <details><summary>Kuidas IIRIS toimib?</summary><p>Kohe avanevad Minu Rahu ja Minu Raha, meditatsioonid ja puhastused. 3 kuu jooksul lisanduvad Aus raha ja veel 5 meistriklassi. Kord kuus on live Kaidiga. Edasi avaneb iga 30 päeva järel uus teema, kokku kümme.</p></details>
-  <details><summary>Kuidas ma ligipääsu saan?</summary><p>Pärast makset avaneb Sulle IIRIS Floreo Skoolis. Kui midagi jääb segaseks, kirjuta kaidi@kaidikarilaid.com ja aitame.</p></details>
-  <details><summary>Kas see on kuutellimus?</summary><p>Jah, 55 € kuus. Võid alati loobuda.</p></details>
+  <details><summary>Kuidas Külluse KOOD toimib?</summary><p>Kohe avanevad Minu Raha meistriklass ja meditatsioon. 3 kuu jooksul lisanduvad teine meditatsioon ja 5 meistriklassi.</p></details>
+  <details><summary>Kuidas ma ligipääsu saan?</summary><p>Pärast makset avaneb Sulle Külluse KOOD Floreo Skoolis. Kui midagi jääb segaseks, kirjuta kaidi@kaidikarilaid.com ja aitame.</p></details>
+  <details><summary>Kas see on kuutellimus?</summary><p>Ei. 27 € ühekordselt.</p></details>
   <details><summary>Palju aega see võtab?</summary><p>Sa valid ise tempo. Meditatsioonid ja õppetunnid on lühikesed, enamasti 20–30 minutit. Hommik sobib selleks hästi.</p></details>
   <details><summary>Mis siis, kui see pole minu jaoks?</summary><p>Sul on 30 päeva raha tagasi garantii. Kirjuta Kaidile ja saad raha tagasi.</p></details>
-  <details><summary>Kas pean midagi ette teadma?</summary><p>Ei. IIRIS on Floreo esimene aste ja loodud just alustamiseks. Kui tahad hiljem sügavamale, ootavad Sind järgmised astmed.</p></details>
+  <details><summary>Kas pean midagi ette teadma?</summary><p>Ei. Külluse KOOD on loodud just alustamiseks. Kui tahad hiljem sügavamale, ootavad Sind järgmised astmed.</p></details>
  </div>
 </div></section>
 
@@ -386,24 +380,24 @@ html body .vplay:active .pb{transform:scale(.98)}
  <h2>Kõik, mis Sa saad</h2>
  <div class="stack" style="margin-top:30px">
   <ul class="vs">
-   <li class="grp"><span>Kohe avatud</span><span>142 €</span></li>
-   <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12.5l4 4 8-9"/></svg></span><span><b>Minu Rahu ja Minu Raha meistriklassid</b><i>Rahu kehas ja selgus rahas</i></span><em>80 €</em></li>
-   <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12.5l4 4 8-9"/></svg></span><span><b>Meditatsioonid</b><i>Rahunemiseks oma tempos</i></span><em>2 × 20 €</em></li>
-   <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12.5l4 4 8-9"/></svg></span><span><b>Puhastused</b><i>Puhastus 1 ja 2</i></span><em>22 €</em></li>
-   <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12.5l4 4 8-9"/></svg></span><span><b>Salvestused</b><i>Kaidi ja Hendriku ühised salvestused</i></span><em class="bon">Boonus</em></li>
-   <li class="grp"><span>Avaneb 3 kuu jooksul</span><span>349 €</span></li>
-   <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12.5l4 4 8-9"/></svg></span><span><b>„Aus raha”</b><i>10 osa, igaüks 30 minutit</i></span><em>149 €</em></li>
+   <li class="grp"><span>Kohe avatud</span><span>60 €</span></li>
+   <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12.5l4 4 8-9"/></svg></span><span><b>Minu Raha meistriklass</b><i>Selgus rahas</i></span><em>40 €</em></li>
+   <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12.5l4 4 8-9"/></svg></span><span><b>Raha harjutused</b><i>Küsimused ja üks samm õitsengusse</i></span><em class="bon">Boonus</em></li>
+   <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12.5l4 4 8-9"/></svg></span><span><b>21 päeva külluse meditatsioon</b><i>20 minutit igaks hommikuks</i></span><em>20 €</em></li>
+   <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12.5l4 4 8-9"/></svg></span><span><b>FB grupp RUUM</b><i>Naised samal teel</i></span><em class="bon">Boonus</em></li>
+   <li class="grp"><span>Avaneb 3 kuu jooksul</span><span>220 €</span></li>
+   <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12.5l4 4 8-9"/></svg></span><span><b>Meditatsioon 2</b><i>Rahunemiseks oma tempos</i></span><em>20 €</em></li>
    <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12.5l4 4 8-9"/></svg></span><span><b>5 meistriklassi</b><i>Minu Keha, Minu Suhted, Vastuvõtmise kunst, Elu omas väes, Usaldus</i></span><em>5 × 40 €</em></li>
   </ul>
   <div class="tot">
    <div class="rc">
-    <div class="rr"><span class="rl">Väärtus eraldi ostes</span><s class="rv0" aria-label="491 eurot">491 €</s></div>
-    <div class="rr rr2"><span class="rl">Pakkumine aktivatsiooni kuulajale</span><span class="pn rn"><span class="pa">55 €</span><span class="pp">/kuu</span></span></div>
-    <p class="r3"><span>Juba esimesel kuul 142 € väärtuses</span><span class="sep"> · </span><span>kõik 491 € väärtuses 3 kuu jooksul</span></p>
+    <div class="rr"><span class="rl">Väärtus eraldi ostes</span><s class="rv0" aria-label="280 eurot">280 €</s></div>
+    <div class="rr rr2"><span class="rl">Pakkumine aktivatsiooni kuulajale</span><span class="pn rn"><span class="pa">27 €</span><span class="pp">ühekordne makse</span></span></div>
+    <p class="r3"><span>Kohe 60 € väärtuses</span><span class="sep"> · </span><span>kõik 280 € väärtuses 3 kuu jooksul</span></p>
    </div>
-   <div class="fx"><small class="lo">Võid alati loobuda</small><div class="gb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/><path d="M8.5 12.2l2.4 2.4 4.6-5"/></svg><span>30 päeva raha tagasi garantii</span></div></div>
+   <div class="fx"><div class="gb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/><path d="M8.5 12.2l2.4 2.4 4.6-5"/></svg><span>30 päeva raha tagasi garantii</span></div></div>
   </div>
-  <a class="btn buy" href="https://buy.stripe.com/5kQaEX7hqdMp1Y3gmy2kw0q" target="_blank" rel="noopener">Alusta IIRISega täna</a>
+  <a class="btn buy" href="https://buy.stripe.com/eVqaEXcBK9w9auz1rE2kw0y" target="_blank" rel="noopener">Alusta Külluse KOODiga täna</a>
  </div>
 </div></section>
 </main>
@@ -414,7 +408,7 @@ html body .vplay:active .pb{transform:scale(.98)}
 var $=function(x){return document.getElementById(x)},px=window.px||function(){};
 /* ?src → Stripe client_reference_id, so the sale keeps its source (same src rule as the landing) */
 var m=location.search.match(/[?&](?:src|utm_source)=([\w-]{1,30})/),ref="kullus-iiris"+(m?"-"+m[1]:"");
-document.querySelectorAll("a.buy").forEach(function(a){if(/buy\.stripe\.com/.test(a.href))a.href=a.href.split("?")[0]+"?client_reference_id="+encodeURIComponent(ref);a.addEventListener("click",function(){px("track","InitiateCheckout",{value:55,currency:"EUR",content_name:"IIRIS"})})});
+document.querySelectorAll("a.buy").forEach(function(a){if(/buy\.stripe\.com/.test(a.href))a.href=a.href.split("?")[0]+"?client_reference_id="+encodeURIComponent(ref);a.addEventListener("click",function(){px("track","InitiateCheckout",{value:27,currency:"EUR",content_name:"KULLUSE KOOD"})})});
 /* VSL: own video, own UI. Click toggles play/pause, mute toggle, gold progress border 12% -> 100% */
 var v=$("vsl"),vv=$("vv"),pr=v.querySelector(".pr"),mb=$("vmute"),F0=.12,raf=0,seen=false;
 function fill(f){pr.style.strokeDashoffset=String(1-Math.max(F0,Math.min(1,f)))}
