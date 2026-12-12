@@ -105,15 +105,36 @@ body:after{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradie
 .ft{background:rgba(251,246,238,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:0!important}
 .fcard{background:rgba(255,255,255,.94)!important}
 @media(max-width:600px){body:before{background-position:88% 60%}body:after{background:linear-gradient(to bottom,rgba(251,246,238,.15) 0%,rgba(251,246,238,.6) 30%,rgba(251,246,238,.75) 100%)}.hero{padding-top:180px!important}.hero .w>*{max-width:none}}
-@media(min-width:800px){.s2 .w{margin:0 auto}}</style></head>
+@media(min-width:800px){.s2 .w{margin:0 auto}}
+/* WOW theme 12.12 */
+:root{--ocean:#0b2630;--ocean2:#123b47;--sun1:#f8cf7e;--sun2:#ef8f5f;--sand:#f8f0e4;--sand2:#f1e3cc}
+html{background:var(--sand)!important}body{background:var(--sand)!important}
+body:before,body:after{display:none!important;content:none!important}
+.hero2{position:relative;isolation:isolate;min-height:clamp(520px,86vh,860px);display:flex;align-items:flex-end;justify-content:center;text-align:center;padding:0 20px clamp(56px,9vh,96px);background:#0b2630 url(a/bali-hero-wide.jpg) 42% 55%/cover no-repeat;color:#fff8ec}
+.hero2:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(11,38,48,.55) 0%,rgba(11,38,48,0) 26%,rgba(11,38,48,0) 48%,rgba(11,38,48,.78) 82%,#0b2630 100%)}
+.hero2 .in{max-width:880px}
+.hero2 .kick{color:var(--sun1)!important;letter-spacing:.32em;font-size:13px;font-weight:700;text-transform:uppercase;margin:0 0 14px;text-shadow:0 1px 10px rgba(0,0,0,.35)}
+.hero2 h1{font-family:Marcellus,serif;font-weight:400;color:#fff8ec!important;font-size:clamp(36px,6.2vw,74px);line-height:1.04;margin:0 0 20px;text-shadow:0 4px 30px rgba(0,0,0,.35)}
+.hero2 .when{display:inline-block;margin:0 0 16px;padding:9px 18px;border-radius:999px;font-size:15px;font-weight:600;color:#2b1233;background:linear-gradient(135deg,var(--sun1),#f3b56a);box-shadow:0 10px 30px -10px rgba(239,143,95,.8)}
+.hero2 .sub{max-width:640px;margin:0 auto;font-size:clamp(16px,1.6vw,19px);line-height:1.5;color:rgba(255,248,236,.9)}
+.dark{position:relative;color:#fff8ec;background:radial-gradient(1100px 520px at 85% 0%,rgba(239,143,95,.22),transparent 60%),radial-gradient(900px 500px at 0% 100%,rgba(248,207,126,.12),transparent 60%),linear-gradient(180deg,#0b2630 0%,#123b47 100%)!important}
+.dark h2,.dark h3{color:#fff8ec}
+.dark .fcard,.dark .offer{background:#fffdf9!important;color:var(--ink);border:1px solid rgba(248,207,126,.55)!important;box-shadow:0 40px 90px -40px rgba(0,0,0,.75),0 0 0 6px rgba(248,207,126,.08)!important}
+.dark .fcard h2,.dark .fcard h3{color:var(--plum)}
+.vid,.vsl{border-radius:24px!important;box-shadow:0 40px 90px -40px rgba(0,0,0,.8),0 0 0 1px rgba(248,207,126,.35)!important}
+.btn:not(.btn2){color:#2b1233!important;background:linear-gradient(135deg,#fbd98d 0%,#f6b26b 55%,#ef8f5f 100%)!important;border:0!important;box-shadow:0 16px 36px -14px rgba(239,143,95,.85),inset 0 1px 0 rgba(255,255,255,.5)!important}
+.btn:not(.btn2):hover{filter:brightness(1.05)}
+.alt{background:linear-gradient(180deg,var(--sand) 0,var(--sand2) 90px,var(--sand2) calc(100% - 90px),var(--sand))!important}
+h2{color:var(--plum)}
+.ft{background:#0b2630!important;color:rgba(255,248,236,.75)!important;border:0!important}.ft .fb{color:#fff8ec!important}.ft a{color:var(--sun1)!important}
+@media(max-width:700px){.hero2{min-height:min(78vh,640px);background-position:40% 50%;padding-bottom:44px}.hero2 h1{font-size:36px}}
+@media(min-width:901px){.hero2{justify-content:flex-end;text-align:left;align-items:center;padding:0 6vw 0 0;background-position:72% 55%}.hero2 .in{max-width:min(640px,50vw)}.hero2 h1{font-size:clamp(40px,4.6vw,66px)}.hero2 .sub{margin:0}.hero2:before{background:linear-gradient(90deg,rgba(11,38,48,0) 30%,rgba(11,38,48,.55) 62%,rgba(11,38,48,.75) 100%),linear-gradient(180deg,rgba(11,38,48,0) 70%,#0b2630 100%)}}
+</style></head>
 <body>
 
-<header class="hero"><div class="w wide">
-<p class="kick">Bali reis · Täielikult elus</p>
-<h1>12 päeva avastamist, vabadust ja elurõõmu</h1>
-</div></header>
+<header class="hero2"><div class="in"><p class="kick">Bali reis · Täielikult elus</p><h1>12 päeva avastamist, vabadust ja elurõõmu</h1><p class="sub">Mitte ekskursioon, kus tuleb kõik kohad läbi käia. Ühine teekond: ookean, troopiline loodus, uued paigad ja aega iseendale.</p></div></header>
 
-<section class="sec"><div class="w wide"><div class="cols">
+<section class="sec dark"><div class="w wide"><div class="cols">
 <div class="vid" role="img" aria-label="Kaidi" id="video"></div>
 <div class="fcard">
 <p class="when">Kaidi ja Hendrikuga · Bali · 19.–30. jaanuar 2027</p>
@@ -130,7 +151,6 @@ body:after{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradie
 </div>
 </div></div></section>
 
-<section class="s2"><div class="w"><p>Mitte ekskursioon, kus tuleb kõik kohad läbi käia. Ühine teekond: ookean, troopiline loodus, uued paigad ja aega iseendale.</p></div></section>
 
 <footer class="ft"><span class="fb">Floreo · Ma õitsen</span><img class="fl" src="https://kaidikarilaid.com/assets/sym-gold-email-dark.gif" alt="Floreo" width="44" height="44"><a href="/tingimused.html">Tingimused</a></footer>
 <script>

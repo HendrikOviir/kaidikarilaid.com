@@ -130,15 +130,59 @@ details .in{padding:0 22px 20px;color:var(--mut)}
 #ok{max-width:520px;margin:0 auto;text-align:center}
 #ok h3{font-size:30px;color:var(--plum);margin-bottom:8px}
 @media(max-width:600px){.wrap{padding:0 16px}.hero{padding:24px 0 48px}.btn{font-size:17px;padding:16px 22px;min-height:58px}.sec{padding:56px 0}.offer{padding:26px 18px}.stack{padding:20px 18px}.days li{grid-template-columns:62px minmax(0,1fr)}.rg{grid-template-columns:auto minmax(0,1fr)}.rg b{white-space:nowrap}.fc{padding:22px 18px}.fc h3{font-size:25px}.when{font-size:15px}.pc{padding:22px 18px}.fcard{padding:26px 18px 22px}}
-.choices{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}.choices .fcard{display:flex;flex-direction:column;gap:10px}.choices .fcard .btn{margin-top:auto}.choices form{display:flex;flex-direction:column;gap:10px;flex:1}.chn{margin:0;font-family:Marcellus,serif;font-size:28px;color:var(--gold2,#b8913a);line-height:1}.ch h3{margin:0}.btn2{background:transparent!important;color:var(--plum)!important;box-shadow:inset 0 0 0 2px var(--plum)!important}.dep{margin-top:22px;display:flex;align-items:center;justify-content:space-between;gap:20px}.dep h3{margin:0 0 4px}.dep .btn{flex:none}@media(max-width:860px){.choices{grid-template-columns:1fr}.dep{flex-direction:column;align-items:stretch;text-align:center}}.dep>div{flex:1;min-width:0}.dep .btn{width:auto!important;margin-top:0!important;padding-left:34px;padding-right:34px;white-space:nowrap}.choices .fcard{padding-top:26px}@media(max-width:860px){.dep .btn{width:100%!important}}.vsl:after,.vid:after,.vsl:before,.vid:before{display:none!important;content:none!important}.vsl,.vid{cursor:default}</style></head>
+.choices{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}.choices .fcard{display:flex;flex-direction:column;gap:10px}.choices .fcard .btn{margin-top:auto}.choices form{display:flex;flex-direction:column;gap:10px;flex:1}.chn{margin:0;font-family:Marcellus,serif;font-size:28px;color:var(--gold2,#b8913a);line-height:1}.ch h3{margin:0}.btn2{background:transparent!important;color:var(--plum)!important;box-shadow:inset 0 0 0 2px var(--plum)!important}.dep{margin-top:22px;display:flex;align-items:center;justify-content:space-between;gap:20px}.dep h3{margin:0 0 4px}.dep .btn{flex:none}@media(max-width:860px){.choices{grid-template-columns:1fr}.dep{flex-direction:column;align-items:stretch;text-align:center}}.dep>div{flex:1;min-width:0}.dep .btn{width:auto!important;margin-top:0!important;padding-left:34px;padding-right:34px;white-space:nowrap}.choices .fcard{padding-top:26px}@media(max-width:860px){.dep .btn{width:100%!important}}.vsl:after,.vid:after,.vsl:before,.vid:before{display:none!important;content:none!important}.vsl,.vid{cursor:default}
+.choices{gap:22px!important}
+.ch{display:flex;flex-direction:column;padding:30px 26px 26px!important;background:rgba(255,255,255,.96)!important;border:1px solid rgba(154,106,20,.22)!important;border-radius:26px!important;box-shadow:0 30px 60px -34px rgba(75,31,94,.45)!important;transition:transform .25s,box-shadow .25s}
+.ch:hover{transform:translateY(-3px);box-shadow:0 38px 70px -34px rgba(75,31,94,.55)!important}
+.ch form{display:flex;flex-direction:column;gap:10px;flex:1}.ch form .btn,.ch>.btn{margin-top:auto}
+.ch .chn{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:linear-gradient(145deg,#f6dea6,#d9ad55);color:#4b1f5e;font-size:20px;margin:0 0 16px;box-shadow:0 6px 14px -6px rgba(154,106,20,.6)}
+.ch h3{font-size:23px;margin:0 0 8px;color:var(--plum)}
+.ch .fs{margin:0 0 14px;color:var(--mut)}
+.ch label{font-size:13px;font-weight:600;letter-spacing:.02em;color:var(--mut)}
+.ch input{padding:11px 14px!important;font-size:16px;border-radius:14px!important;background:#fbf8f3;border:1px solid rgba(75,31,94,.12)!important}
+.ch input:focus{background:#fff;border-color:rgba(154,106,20,.6)!important;outline:0;box-shadow:0 0 0 3px rgba(241,203,130,.35)}
+.ch .btn{width:100%;margin-top:14px}
+.waic{flex:1;display:grid;place-items:center;min-height:120px;color:#4b1f5e}
+.waic svg{width:84px;height:84px;padding:22px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#fff6e0,#f1d79c);box-shadow:0 14px 30px -14px rgba(154,106,20,.7);box-sizing:content-box}
+.dep{margin-top:26px!important;padding:30px 34px!important;border-radius:26px!important;border:0!important;background:linear-gradient(120deg,#3a1450 0%,#5a2a74 60%,#7a4a6a 100%)!important;box-shadow:0 34px 70px -34px rgba(58,20,80,.75)!important}
+.dep h3{color:#f6dea6!important;font-size:26px;margin:0 0 6px}.dep .fs{color:rgba(251,246,238,.85)!important;margin:0}
+.dep .btn{background:linear-gradient(145deg,#f6dea6,#d9ad55)!important;color:#3a1450!important;border:0!important;box-shadow:0 12px 26px -12px rgba(0,0,0,.5)!important;white-space:nowrap;padding-left:34px;padding-right:34px}
+@media(max-width:899px){.waic{min-height:90px}.waic svg{width:60px;height:60px;padding:18px}}
+
+/* WOW theme 12.12 */
+:root{--ocean:#0b2630;--ocean2:#123b47;--sun1:#f8cf7e;--sun2:#ef8f5f;--sand:#f8f0e4;--sand2:#f1e3cc}
+html{background:var(--sand)!important}body{background:var(--sand)!important}
+body:before,body:after{display:none!important;content:none!important}
+.hero2{position:relative;isolation:isolate;min-height:clamp(520px,86vh,860px);display:flex;align-items:flex-end;justify-content:center;text-align:center;padding:0 20px clamp(56px,9vh,96px);background:#0b2630 url(a/bali-hero-wide.jpg) 42% 55%/cover no-repeat;color:#fff8ec}
+.hero2:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(11,38,48,.55) 0%,rgba(11,38,48,0) 26%,rgba(11,38,48,0) 48%,rgba(11,38,48,.78) 82%,#0b2630 100%)}
+.hero2 .in{max-width:880px}
+.hero2 .kick{color:var(--sun1)!important;letter-spacing:.32em;font-size:13px;font-weight:700;text-transform:uppercase;margin:0 0 14px;text-shadow:0 1px 10px rgba(0,0,0,.35)}
+.hero2 h1{font-family:Marcellus,serif;font-weight:400;color:#fff8ec!important;font-size:clamp(36px,6.2vw,74px);line-height:1.04;margin:0 0 20px;text-shadow:0 4px 30px rgba(0,0,0,.35)}
+.hero2 .when{display:inline-block;margin:0 0 16px;padding:9px 18px;border-radius:999px;font-size:15px;font-weight:600;color:#2b1233;background:linear-gradient(135deg,var(--sun1),#f3b56a);box-shadow:0 10px 30px -10px rgba(239,143,95,.8)}
+.hero2 .sub{max-width:640px;margin:0 auto;font-size:clamp(16px,1.6vw,19px);line-height:1.5;color:rgba(255,248,236,.9)}
+.dark{position:relative;color:#fff8ec;background:radial-gradient(1100px 520px at 85% 0%,rgba(239,143,95,.22),transparent 60%),radial-gradient(900px 500px at 0% 100%,rgba(248,207,126,.12),transparent 60%),linear-gradient(180deg,#0b2630 0%,#123b47 100%)!important}
+.dark h2,.dark h3{color:#fff8ec}
+.dark .fcard,.dark .offer{background:#fffdf9!important;color:var(--ink);border:1px solid rgba(248,207,126,.55)!important;box-shadow:0 40px 90px -40px rgba(0,0,0,.75),0 0 0 6px rgba(248,207,126,.08)!important}
+.dark .fcard h2,.dark .fcard h3{color:var(--plum)}
+.vid,.vsl{border-radius:24px!important;box-shadow:0 40px 90px -40px rgba(0,0,0,.8),0 0 0 1px rgba(248,207,126,.35)!important}
+.btn:not(.btn2){color:#2b1233!important;background:linear-gradient(135deg,#fbd98d 0%,#f6b26b 55%,#ef8f5f 100%)!important;border:0!important;box-shadow:0 16px 36px -14px rgba(239,143,95,.85),inset 0 1px 0 rgba(255,255,255,.5)!important}
+.btn:not(.btn2):hover{filter:brightness(1.05)}
+.alt{background:linear-gradient(180deg,var(--sand) 0,var(--sand2) 90px,var(--sand2) calc(100% - 90px),var(--sand))!important}
+h2{color:var(--plum)}
+.ft{background:#0b2630!important;color:rgba(255,248,236,.75)!important;border:0!important}.ft .fb{color:#fff8ec!important}.ft a{color:var(--sun1)!important}
+@media(max-width:700px){.hero2{min-height:min(78vh,640px);background-position:40% 50%;padding-bottom:44px}.hero2 h1{font-size:36px}}
+@media(min-width:901px){.hero2{justify-content:flex-end;text-align:left;align-items:center;padding:0 6vw 0 0;background-position:72% 55%}.hero2 .in{max-width:min(640px,50vw)}.hero2 h1{font-size:clamp(40px,4.6vw,66px)}.hero2 .sub{margin:0}.hero2:before{background:linear-gradient(90deg,rgba(11,38,48,0) 30%,rgba(11,38,48,.55) 62%,rgba(11,38,48,.75) 100%),linear-gradient(180deg,rgba(11,38,48,0) 70%,#0b2630 100%)}}
+</style></head>
 <body><main>
 
-<header class="hero"><div class="wrap">
+<header class="hero2"><div class="in">
 <p class="kick">Bali reis · Täielikult elus</p>
 <h1>12 päeva avastamist, vabadust ja elurõõmu</h1>
 <p class="when">Kaidi ja Hendrikuga · Bali · 19.–30. jaanuar 2027</p>
 <p class="sub">Mitte ekskursioon, kus tuleb kõik kohad läbi käia. Ühine teekond: ookean, troopiline loodus, uued paigad ja aega iseendale.</p>
 
+</div></header>
+<section class="sec dark"><div class="wrap">
 <div class="grid">
 <div class="vsl" id="vsl" role="img" aria-label="Kaidi"></div>
 <div class="offer">
@@ -148,7 +192,7 @@ details .in{padding:0 22px 20px;color:var(--mut)}
 <ul class="checks"><li>11 ööd kahekohalistes tubades</li><li>Rolleri rent ja planeeritud kütus</li><li>Lennujaama- ning valitud autotransfeerid</li><li>Blue Lagooni snorgeldamine ja varustus</li><li>Planeeritud sissepääsud, riisiterrassid ja Happy Swing</li><li>Green Schooli külastus, kui aeg kinnitatakse</li><li>Ühised koosolemised ja programmi korraldus</li></ul>
 <a class="btn" href="#taotlus">Vali oma järgmine samm</a>
 </div></div>
-</div></header>
+</div></section>
 
 <section class="sec alt"><div class="wrap">
 <h2>Mis reis see on?</h2>
@@ -233,6 +277,7 @@ details .in{padding:0 22px 20px;color:var(--mut)}
 <div class="fcard ch">
 <p class="chn">1</p><h3>Kirjuta Kaidile</h3>
 <p class="fs">Küsi otse WhatsAppis. Kaidi vastab ise.</p>
+<div class="waic" aria-hidden="true"><svg viewBox="0 0 32 32" width="46" height="46"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7c-2 0-3.9-.5-5.6-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.7 5 2.1.9 3 1 4 .8.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.2-.6-.4z"/></svg></div>
 <a class="btn" id="wa" href="https://wa.me/3725299119?text=Tere%20Kaidi!%20Tunnen%20kutset%20Bali%20reisile%2019.%E2%80%9330.01.2027." target="_blank" rel="noopener">Ava WhatsApp</a>
 </div>
 <div class="fcard ch">
