@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="et"><head>
+<!-- Meta Pixel (same dataset as Kompass/AI/Keha). Silent on localhost. Event: CompleteRegistration -->
+<script>
+(function(){var h=location.hostname;
+if(location.protocol==="file:"||h==="localhost"||h==="127.0.0.1"||/\.local$/.test(h)||/^192\.168\./.test(h)){window.fbq=function(){}}
+else{!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','587447591933718')}
+window.px=function(){try{fbq.apply(null,arguments)}catch(e){}};px('track','PageView')})();
+</script>
+
+<style id="boot">body{opacity:0}html{background:#fbf6ee}</style>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="light"><meta name="theme-color" content="#fbf6ee">
+<title>Bali reis · Täielikult elus · Kaidi ja Hendrikuga</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Marcellus&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf6ee;--bg2:#f3ead9;--ink:#2a1838;--mut:#5e5068;--plum:#4b1f5e;--plum2:#341445;--gold:#9a6a14;--goldl:#f1cb82;--gold2:#e2a93f;--card:#fff;--line:rgba(42,24,56,.13)}
+*{box-sizing:border-box}
+html{overflow-x:hidden;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.5 -apple-system,"SF Pro Display","SF Pro Text",system-ui,"Helvetica Neue",sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p{margin:0}
+a{color:inherit}
+h1,h2,h3,.name,.big{font-family:Marcellus,serif;font-weight:400;letter-spacing:0;text-wrap:balance}
+p{text-wrap:pretty}
+.kick{font-size:clamp(13px,1.5vw,16px);font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:12px;text-wrap:balance}
+.ph{background:rgba(226,169,63,.2);color:#7a4f06;border-radius:6px;padding:1px 6px;font-weight:600;font-size:.92em;overflow-wrap:anywhere}
+.btn{all:unset;box-sizing:border-box;cursor:pointer;position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;text-align:center;min-height:60px;padding:18px 40px;border-radius:999px;font-weight:700;font-size:18px;letter-spacing:.01em;color:#ffe7b0;background:linear-gradient(180deg,#5d2a73 0%,#4b1f5e 55%,#341445 100%);border:1px solid rgba(241,203,130,.6);box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 12px 30px -12px rgba(75,31,94,.7);transition:transform 100ms ease-out}
+.btn::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(241,203,130,.35),transparent);transform:skewX(-20deg);animation:ctaShine 3.6s ease-in-out infinite}
+@keyframes ctaShine{0%,55%{left:-60%}100%{left:130%}}
+@media(hover:hover){.btn:hover{transform:translateY(-2px)}}
+.btn:active{transform:scale(.97)}
+.btn:focus-visible{outline:3px solid var(--gold2);outline-offset:3px}
+.btn[disabled]{opacity:.6}
+form{display:grid;gap:14px}
+label{font-weight:600;font-size:15px;display:block;margin-bottom:6px;color:var(--ink)}
+input,textarea{width:100%;padding:15px 16px;border-radius:16px;border:1.5px solid rgba(42,24,56,.18);background:#fff;color:var(--ink);font:400 17px -apple-system,"SF Pro Text",system-ui,sans-serif;min-height:54px}
+input:focus,textarea:focus{outline:none;border-color:var(--plum);box-shadow:0 0 0 4px rgba(226,169,63,.35)}
+textarea{min-height:110px;resize:vertical}
+input.bad,textarea.bad{border-color:#c0392b}
+.err:empty{display:none}
+.err{color:#b02a1c;font-size:15px;min-height:20px;margin:0}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.trust{font-size:14px;color:var(--mut);text-align:center;margin:2px 0 0}
+.fcard{padding:30px 26px 26px;border-radius:28px;corner-shape:squircle;background:#fff;border:1px solid rgba(154,106,20,.35);box-shadow:0 28px 60px -28px rgba(75,31,94,.45),0 2px 0 rgba(241,203,130,.5) inset}
+.fcard h2{font-size:clamp(26px,3vw,32px);line-height:1.15;margin-bottom:6px;color:var(--plum)}
+.fcard .fs{color:var(--mut);font-size:16px;margin-bottom:20px}
+.fcard .btn{width:100%;margin-top:6px}
+.ft{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;text-align:center;font-size:14px;color:var(--mut);padding:30px 16px calc(36px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}
+.ft .fb{display:inline-flex;align-items:center;gap:9px;font-family:Marcellus,serif;font-size:19px;letter-spacing:.06em;color:var(--plum)}
+.ft .fb img{width:28px;height:28px;border-radius:50%;background:#1a0c24}
+.vsl,.vid{position:relative;aspect-ratio:16/9;width:100%;border-radius:22px;border:1.5px solid rgba(154,106,20,.5)!important;background:#2a1838 url(a/bali-thumb.jpg) 50% 30%/cover no-repeat!important;overflow:hidden;box-shadow:0 24px 60px -24px rgba(75,31,94,.55);color:#fff!important;font-weight:600;display:flex;align-items:flex-end;justify-content:flex-start;padding:16px 20px;text-align:left;text-shadow:0 1px 8px rgba(0,0,0,.8)}
+.vsl:after,.vid:after{content:"";position:absolute;left:50%;top:50%;width:88px;height:88px;margin:-44px 0 0 -44px;border-radius:50%;background:linear-gradient(180deg,#ffe7b0,#f5c96a 55%,#e2a93f) ;box-shadow:inset 0 1px 0 rgba(255,255,255,.8),0 0 0 10px rgba(255,214,140,.25),0 12px 40px rgba(0,0,0,.45)}
+.vsl:before,.vid:before{content:"";position:absolute;z-index:1;left:50%;top:50%;width:0;height:0;margin:-17px 0 0 -11px;border-left:30px solid #2a1800;border-top:17px solid transparent;border-bottom:17px solid transparent;transform:translateX(3px)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}.narrow{max-width:760px}
+h1{font-size:clamp(30px,3.6vw,50px);line-height:1.12;max-width:20em;margin:0 auto;color:var(--plum)}
+h2{font-size:clamp(30px,3.6vw,44px);line-height:1.12;text-align:center;margin-bottom:14px;color:var(--plum)}
+.lead{text-align:center;color:var(--mut);font-size:clamp(17px,1.4vw,19px);max-width:34em;margin:0 auto 34px;text-wrap:balance}
+.sub{font-size:clamp(17px,1.35vw,19px);line-height:1.4;color:var(--ink);max-width:40em;margin:12px auto 0;text-wrap:balance}
+.when{display:inline-block;margin:16px 0 0;padding:8px 18px;border:1px solid rgba(154,106,20,.5);border-radius:18px;background:rgba(241,203,130,.28);font-weight:600;font-size:16px;color:var(--plum)}
+.hero{padding:34px 0 64px;text-align:center}
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:24px;margin-top:30px;text-align:left}
+@media(min-width:960px){.grid{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:32px;align-items:center}}
+.offer{display:flex;flex-direction:column;text-align:center;padding:28px 24px;border-radius:28px;corner-shape:squircle;background:#fff;border:1px solid rgba(154,106,20,.4);box-shadow:0 28px 60px -28px rgba(75,31,94,.45)}
+.lv{font-size:13px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.pa{font-family:Marcellus,serif;font-size:clamp(48px,4.6vw,60px);line-height:1;color:var(--plum);margin:10px 0 4px;font-variant-numeric:tabular-nums}
+.prom2{font-size:15px;color:var(--mut);margin-bottom:6px}
+.checks{list-style:none;padding:0;margin:14px auto 20px;display:grid;gap:9px;text-align:left}
+.checks li{display:flex;align-items:flex-start;gap:10px;font-size:15.5px;line-height:1.35}
+.checks li::before{content:"";flex:none;width:20px;height:20px;margin-top:1px;border-radius:50%;background:rgba(226,169,63,.2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%234b1f5e' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/13px no-repeat;border:1px solid rgba(154,106,20,.5)}
+.offer .btn{width:100%;padding-left:20px;padding-right:20px}
+.sec{padding:76px 0}
+.sec.alt{background:linear-gradient(180deg,rgba(243,234,217,0) 0,var(--bg2) 90px,var(--bg2) calc(100% - 90px),rgba(243,234,217,0))}
+.feat{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+@media(min-width:860px){.feat{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}}
+.fc{position:relative;padding:28px 24px 26px;border-radius:28px;corner-shape:squircle;background:#fff;border:1px solid rgba(154,106,20,.28);box-shadow:0 22px 50px -34px rgba(75,31,94,.5);text-align:left;overflow:hidden}
+.fc .sn{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-family:Marcellus,serif;font-size:21px;color:var(--plum);border:1.5px solid rgba(154,106,20,.6);background:rgba(241,203,130,.3);margin-bottom:16px}
+.fc h3{font-size:28px;line-height:1.1;color:var(--plum);margin-bottom:8px}
+.fc p{color:var(--mut);font-size:17px;line-height:1.45}
+.note{text-wrap:balance;text-align:center;color:var(--mut);font-size:16px;margin-top:22px}
+.prog{display:grid;gap:12px;max-width:760px;margin:0 auto}
+.prog details{border-radius:22px;corner-shape:squircle;background:#fff;border:1px solid var(--line);overflow:hidden}
+.prog summary,.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:60px;padding:16px 22px;font-weight:600;font-size:18px}
+summary::-webkit-details-marker{display:none}
+summary:focus{outline:none}summary:focus-visible{box-shadow:inset 0 0 0 2px var(--gold2);border-radius:22px}
+summary::after{content:"";flex:none;width:12px;height:12px;border-right:2px solid var(--plum);border-bottom:2px solid var(--plum);transform:rotate(45deg) translateY(-3px);transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+details[open] summary::after{transform:rotate(225deg) translateY(-3px)}
+details .in{padding:0 22px 20px;color:var(--mut)}
+.days{list-style:none;margin:0;padding:0}
+.days li{display:grid;grid-template-columns:72px minmax(0,1fr);gap:12px;padding:10px 0;border-top:1px solid var(--line);font-size:16.5px}
+.days b{color:var(--gold);font-weight:600}
+.days span{color:var(--ink)}
+.rhythm{max-width:760px;margin:34px auto 0;padding:24px 26px;border-radius:26px;corner-shape:squircle;background:#fff;border:1px solid rgba(154,106,20,.28)}
+.rhythm h3{font-size:26px;color:var(--plum);margin-bottom:12px}
+.rg{display:grid;grid-template-columns:110px minmax(0,1fr);gap:8px 14px;font-size:16.5px}
+.rg b{color:var(--gold);font-weight:600}
+.stack{max-width:720px;margin:0 auto;padding:26px 28px 24px;border-radius:30px;corner-shape:squircle;background:#fff;border:1px solid rgba(154,106,20,.45);box-shadow:0 28px 60px -30px rgba(75,31,94,.45)}
+.vs{list-style:none;padding:0;margin:0}
+.vs li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:start;padding:14px 0;border-bottom:1px solid var(--line)}
+.vs li:last-child{border-bottom:0}
+.vs .ic{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;border:1px solid rgba(154,106,20,.55);background:rgba(241,203,130,.3);margin-top:1px}
+.vs .ic svg{width:14px;height:14px;fill:none;stroke:var(--plum);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.vs b{display:block;font-weight:600;font-size:17px;color:var(--plum);line-height:1.3}
+.vs i{display:block;font-style:normal;font-size:15.5px;color:var(--mut);line-height:1.4;margin-top:2px}
+.who{list-style:none;padding:0;margin:0 auto;max-width:720px;display:grid;gap:12px}
+.who li{display:flex;gap:14px;padding:18px 22px;border-radius:22px;corner-shape:squircle;background:#fff;border:1px solid var(--line);font-size:17px;line-height:1.4}
+.who li::before{content:"";flex:none;width:10px;height:10px;margin-top:8px;border-radius:50%;background:var(--gold2)}
+.hosts{align-items:start;display:grid;grid-template-columns:minmax(0,1fr);gap:36px;margin-top:34px}
+@media(min-width:760px){.hosts{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}}
+.host{text-align:center;display:flex;flex-direction:column;align-items:center}
+.host img{width:min(220px,58vw);height:min(220px,58vw);flex:none;object-fit:cover;border-radius:50%;border:2px solid rgba(154,106,20,.7);box-shadow:0 0 0 6px rgba(241,203,130,.35),0 24px 50px -22px rgba(75,31,94,.6);margin-bottom:22px}
+.host h3{font-size:28px;color:var(--plum);margin-bottom:10px}
+.host p{color:var(--mut);max-width:20em}
+.pr{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+@media(min-width:860px){.pr{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}}
+.pc{padding:26px 24px;border-radius:28px;corner-shape:squircle;background:#fff;border:1px solid rgba(154,106,20,.28)}
+.pc h3{font-size:26px;color:var(--plum);margin-bottom:10px}
+.pc p{color:var(--ink);font-size:17px;margin-bottom:6px}
+.pc ul{list-style:none;padding:0;margin:0}
+.pc li{display:flex;gap:12px;padding:9px 0;border-top:1px solid var(--line);font-size:16.5px;line-height:1.4}
+.pc li:first-child{border-top:0}
+.pc li::before{content:"";flex:none;width:8px;height:8px;margin-top:9px;border-radius:50%;background:var(--gold2)}
+.pc .tot{margin-top:12px;font-weight:600;color:var(--plum)}
+.faq{display:grid;gap:12px;max-width:760px;margin:0 auto}
+.faq details{border-radius:22px;corner-shape:squircle;background:#fff;border:1px solid var(--line);overflow:hidden}
+.faq .in p{font-size:17px}
+.apply{max-width:520px;margin:0 auto}
+.apply .lead{margin-bottom:26px}
+.close{text-align:center}
+#ok{max-width:520px;margin:0 auto;text-align:center}
+#ok h3{font-size:30px;color:var(--plum);margin-bottom:8px}
+@media(max-width:600px){.wrap{padding:0 16px}.hero{padding:24px 0 48px}.btn{font-size:17px;padding:16px 22px;min-height:58px}.sec{padding:56px 0}.offer{padding:26px 18px}.stack{padding:20px 18px}.days li{grid-template-columns:62px minmax(0,1fr)}.rg{grid-template-columns:auto minmax(0,1fr)}.rg b{white-space:nowrap}.fc{padding:22px 18px}.fc h3{font-size:25px}.when{font-size:15px}.pc{padding:22px 18px}.fcard{padding:26px 18px 22px}}
+.choices{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}.choices .fcard{display:flex;flex-direction:column;gap:10px}.choices .fcard .btn{margin-top:auto}.choices form{display:flex;flex-direction:column;gap:10px;flex:1}.chn{margin:0;font-family:Marcellus,serif;font-size:28px;color:var(--gold2,#b8913a);line-height:1}.ch h3{margin:0}.btn2{background:transparent!important;color:var(--plum)!important;box-shadow:inset 0 0 0 2px var(--plum)!important}.dep{margin-top:22px;display:flex;align-items:center;justify-content:space-between;gap:20px}.dep h3{margin:0 0 4px}.dep .btn{flex:none}@media(max-width:860px){.choices{grid-template-columns:1fr}.dep{flex-direction:column;align-items:stretch;text-align:center}}.dep>div{flex:1;min-width:0}.dep .btn{width:auto!important;margin-top:0!important;padding-left:34px;padding-right:34px;white-space:nowrap}.choices .fcard{padding-top:26px}@media(max-width:860px){.dep .btn{width:100%!important}}.vsl:after,.vid:after,.vsl:before,.vid:before{display:none!important;content:none!important}.vsl,.vid{cursor:default}</style></head>
+<body><main>
+
+<header class="hero"><div class="wrap">
+<p class="kick">Bali reis · Täielikult elus</p>
+<h1>12 päeva avastamist, vabadust ja elurõõmu</h1>
+<p class="when">Kaidi ja Hendrikuga · Bali · 19.–30. jaanuar 2027</p>
+<p class="sub">Mitte ekskursioon, kus tuleb kõik kohad läbi käia. Ühine teekond: ookean, troopiline loodus, uued paigad ja aega iseendale.</p>
+
+<div class="grid">
+<div class="vsl" id="vsl" role="img" aria-label="Kaidi"></div>
+<div class="offer">
+<span class="lv">Reisi hind</span>
+<div class="pa">2 000 €</div>
+<p class="prom2">11 ööd · 19.–30. jaanuar 2027</p>
+<ul class="checks"><li>11 ööd kahekohalistes tubades</li><li>Rolleri rent ja planeeritud kütus</li><li>Lennujaama- ning valitud autotransfeerid</li><li>Blue Lagooni snorgeldamine ja varustus</li><li>Planeeritud sissepääsud, riisiterrassid ja Happy Swing</li><li>Green Schooli külastus, kui aeg kinnitatakse</li><li>Ühised koosolemised ja programmi korraldus</li></ul>
+<a class="btn" href="#taotlus">Vali oma järgmine samm</a>
+</div></div>
+</div></header>
+
+<section class="sec alt"><div class="wrap">
+<h2>Mis reis see on?</h2>
+<p class="lead">Kõik päevased väljasõidud on vabatahtlikud. Me ei lähe Balile selleks, et võimalikult palju ära näha, vaid et päriselt kogeda: ookeani, loodust, elu, iseennast ja üksteist. Kõik on võimalus, mitte kohustus.</p>
+<div class="feat">
+<div class="fc"><div class="sn">1</div><h3>Lääne-Uluwatu</h3><p>Ookean ja kaljud. 5 päeva.</p></div>
+<div class="fc"><div class="sn">2</div><h3>Lõuna-Uluwatu</h3><p>Rannad ja basseiniga villa. 4 päeva.</p></div>
+<div class="fc"><div class="sn">3</div><h3>Ubudi ümbrus</h3><p>Džungel, kosed ja riisiterrassid. 5 päeva.</p></div>
+</div>
+<p class="note">Vähemalt kaks päeva on täiesti vabad ning teistel päevadel saab grupist eraldi olla.</p>
+</div></section>
+
+<section class="sec"><div class="wrap">
+<h2>Päev päeva haaval</h2>
+<p class="lead">Kõik väljasõidud on vabatahtlikud. Lennud ja majutused kinnitatakse enne broneerimist.</p>
+<div class="prog">
+<details open><summary>Päevad 1–5 · Lääne-Uluwatu</summary><div class="in"><ul class="days"><li><b>Päev 1</b><span>Saabumine, transfeer ja puhkus</span></li><li><b>Päev 2</b><span>Bingin Beach ja Balangani päikeseloojang</span></li><li><b>Päev 3</b><span>Vaba rannapäev</span></li><li><b>Päev 4</b><span>Kaljud ja Karang Boma Cliff</span></li><li><b>Päev 5</b><span>Vaba päev, ookean ja koosolemine</span></li></ul></div></details>
+<details><summary>Päevad 6–9 · Lõuna-Uluwatu</summary><div class="in"><ul class="days"><li><b>Päev 6</b><span>Kolimine villasse ja Melasti Beach</span></li><li><b>Päev 7</b><span>Gunung Payung, soovi korral Green Bowl</span></li><li><b>Päev 8</b><span>Pandawa ja Timbis Beach</span></li><li><b>Päev 9</b><span>Geger Beach, Nusa Dua, soovi korral Canna</span></li></ul><p style="margin-top:10px;font-size:15px">Tasulised lisateenused ei kuulu hinna sisse.</p></div></details>
+<details><summary>Päevad 10–14 · Ubudi ümbrus</summary><div class="in"><ul class="days"><li><b>Päev 10</b><span>Kolimine Ubudi ümbrusesse</span></li><li><b>Päev 11</b><span>Temesi, Sumampan, võimalusel Kanto Lampo</span></li><li><b>Päev 12</b><span>Batur/Kintamani vaated, võimalusel Tukad Cepung</span></li><li><b>Päev 13</b><span>Gunung Kawi Sebatu, Tegallalang ja Happy Swing</span></li><li><b>Päev 14</b><span>Pakkimine ja lennujaamatransfeer</span></li></ul></div></details>
+</div>
+<div class="rhythm"><h3>Päeva rütm</h3>
+<div class="rg"><b>08.00–10.00</b><span>Rahulik hommik ja koosolemine</span><b>10.00–16.00</b><span>Ühine avastusretk või vaba aeg</span><b>17.30–18.30</b><span>Päikeseloojang võimaluse korral</span><b>Õhtud</b><span>Vestlused, söömine, puhkus või omaette aeg</span></div>
+<p style="margin:14px 0 0;font-size:15px;color:var(--mut)">Ajad on paindlikud ja sõltuvad ilmast ning grupist.</p></div>
+</div></section>
+
+<section class="sec alt"><div class="wrap">
+<h2>Mida Sa saad</h2>
+<div class="stack"><ul class="vs">
+<li><span class="ic"><svg viewBox="0 0 24 24"><path d="M6 12.5l4 4 8-9"/></svg></span><div><b>Koosolemised Kaidi ja Hendrikuga</b><i>Hommikused ja õhtused koosolemised, vestlused, kohalolu, kergus ja ruum avastamiseks.</i></div></li><li><span class="ic"><svg viewBox="0 0 24 24"><path d="M6 12.5l4 4 8-9"/></svg></span><div><b>Oma tempo</b><i>Igaüks valib, kas olla koos või võtta aega iseendale.</i></div></li><li><span class="ic"><svg viewBox="0 0 24 24"><path d="M6 12.5l4 4 8-9"/></svg></span><div><b>Kolm erinevat Bali piirkonda</b><i>Läbimõeldud marsruut: kaljud, rannad, džungel, kosed, riisiterrassid.</i></div></li><li><span class="ic"><svg viewBox="0 0 24 24"><path d="M6 12.5l4 4 8-9"/></svg></span><div><b>Korraldus tehtud</b><i>Majutus, rolleri rent, transfeerid ja planeeritud sissepääsud on hinna sees.</i></div></li></ul>
+<a class="btn" href="#taotlus" style="width:100%;margin-top:18px">Vali oma järgmine samm</a></div>
+</div></section>
+
+<section class="sec"><div class="wrap narrow">
+<h2>Kellele see on</h2>
+<ul class="who" style="margin-top:28px">
+<li>Sulle, kes tahad ookeani, troopilist loodust ja uusi paiku, aga ilma kohustuseta kõike läbi käia.</li>
+<li>Sulle, kes tahad aega iseendale ja ruumi avastamiseks.</li>
+<li>Sulle, kes tahad olla koos teistega, kuid valida ise oma tempo: olla koos või võtta aega omaette.</li>
+</ul>
+</div></section>
+
+<section class="sec alt"><div class="wrap">
+<h2>Kaidi ja Hendrik</h2>
+<div class="hosts">
+<div class="host"><img src="a/kaidi-queen.jpg" alt="Kaidi" width="240" height="240" loading="lazy"><h3>Kaidi</h3></div>
+<div class="host"><img src="a/hendrik-host.jpg" alt="Hendrik" width="400" height="400" loading="lazy"><h3>Hendrik</h3></div>
+</div>
+<p class="note">Hommikused ja õhtused koosolemised hoiavad ühist ruumi.</p>
+</div></section>
+
+<section class="sec"><div class="wrap">
+<h2>Praktiline</h2>
+<div class="pr" style="margin-top:30px">
+<div class="pc"><h3>Koht ja kestus</h3><p>Bali, Indoneesia: Uluwatu ja Ubudi ümbrus. 12 päeva, 11 ööd.</p></div>
+<div class="pc"><h3>Kuupäevad</h3><p>19.–30. jaanuar 2027</p></div>
+<div class="pc"><h3>Reisi hind: 2 000 €</h3><ul><li>11 ööd kahekohalistes tubades</li><li>Rolleri rent ja planeeritud kütus</li><li>Lennujaama- ning valitud autotransfeerid</li><li>Blue Lagooni snorgeldamine ja varustus</li><li>Planeeritud sissepääsud, riisiterrassid ja Happy Swing</li><li>Green Schooli külastus, kui aeg kinnitatakse</li><li>Ühised koosolemised ja programmi korraldus</li></ul></div>
+<div class="pc"><h3>Lisakulud (orienteeruvalt)</h3><ul><li>Lennupilet Helsingist edasi-tagasi ~800 €</li><li>Tallinn–Helsingi–Tallinn ~80 €</li><li>Viisa ja Bali turismimaks ~35 €</li><li>Toit 12 päevaks ~180 €</li><li>Reisikindlustus ~50 €</li></ul><p class="tot">Kokku orienteeruvalt 3 145 €. Soovituslik eelarve: 3 200–3 400 €.</p></div>
+<div class="pc"><h3>Makse</h3><p>Ettemaks 250 € broneerib koha. <a href="/tingimused.html">Tingimused</a></p></div>
+<div class="pc" style="grid-column:1/-1"><h3>Enne teeleasumist</h3><ul><li>Pass kehtiv vähemalt 6 kuud saabumisest</li><li>Sobiv reisikindlustus</li><li>Rolleri jaoks tunnustatud juhiluba ja sõidukikategooria</li><li>Indoneesia viisa ning Bali turismimaks</li><li>All Indonesia saabumisdeklaratsioon</li></ul></div>
+</div>
+</div></section>
+
+<section class="sec alt"><div class="wrap">
+<h2>Korduma kippuvad küsimused</h2>
+<div class="faq" style="margin-top:28px">
+<details><summary>Kas kõigis väljasõitudes peab osalema?</summary><div class="in"><p>Ei. Kõik päevased väljasõidud on vabatahtlikud. Osalemine on valik.</p></div></details>
+<details><summary>Kas aega jääb ka endale?</summary><div class="in"><p>Jah. Vähemalt kaks päeva on täiesti vabad ning teistel päevadel on võimalus grupist eraldi olla.</p></div></details>
+<details><summary>Mis on hinna sees?</summary><div class="in"><p>11 ööd kahekohalistes tubades, rolleri rent ja planeeritud kütus, lennujaama- ning valitud autotransfeerid, Blue Lagooni snorgeldamine ja varustus, planeeritud sissepääsud (riisiterrassid ja Happy Swing), Green Schooli külastus kui aeg kinnitatakse, ühised koosolemised ja programmi korraldus.</p></div></details>
+<details><summary>Mis hinna sisse ei kuulu?</summary><div class="in"><p>Lennupilet, Tallinn–Helsingi–Tallinn, viisa ja Bali turismimaks, toit ja reisikindlustus. Ka tasulised lisateenused ei kuulu hinna sisse.</p></div></details>
+<details><summary>Kui palju kokku kulub?</summary><div class="in"><p>Koos lisakuludega orienteeruvalt 3 145 €. Soovituslik eelarve on 3 200–3 400 €.</p></div></details>
+<details><summary>Mida ma rolleri jaoks vajan?</summary><div class="in"><p>Tunnustatud juhiluba ja sõidukikategooriat.</p></div></details>
+<details><summary>Kas lennud broneeritakse kohe?</summary><div class="in"><p>Lennud ja majutused kinnitatakse enne broneerimist.</p></div></details>
+<details><summary>Kui kindel on päevakava?</summary><div class="in"><p>Ajad on paindlikud ja sõltuvad ilmast ning grupist.</p></div></details>
+<details><summary>Millal ja kuidas maksan?</summary><div class="in"><p>Ettemaks 250 € broneerib koha. Muu käib läbi kõnes Kaidiga. <a href="/tingimused.html">Tingimused</a></p></div></details>
+</div>
+</div></section>
+
+<section class="sec" id="taotlus"><div class="wrap">
+<h2>Sinu järgmine samm</h2>
+<p class="fs" style="text-align:center;max-width:560px;margin:0 auto 28px">Vali, mis Sulle praegu sobib. Iga tee viib Kaidini.</p>
+<div class="choices">
+<div class="fcard ch">
+<p class="chn">1</p><h3>Kirjuta Kaidile</h3>
+<p class="fs">Küsi otse WhatsAppis. Kaidi vastab ise.</p>
+<a class="btn" id="wa" href="https://wa.me/3725299119?text=Tere%20Kaidi!%20Tunnen%20kutset%20Bali%20reisile%2019.%E2%80%9330.01.2027." target="_blank" rel="noopener">Ava WhatsApp</a>
+</div>
+<div class="fcard ch">
+<p class="chn">2</p><h3>Kaidi helistab mulle</h3>
+<form id="fc" novalidate autocomplete="on">
+<div><label for="cn">Nimi</label><input id="cn" autocomplete="name" required></div>
+<div><label for="ct">Telefon</label><input id="ct" type="tel" inputmode="tel" autocomplete="tel" required></div>
+<div><label for="cw">Sobiv aeg</label><input id="cw" placeholder="nt E–R pärast 17"></div>
+<div class="hp" aria-hidden="true"><label for="chp">Ära täida</label><input id="chp" tabindex="-1" autocomplete="off"></div>
+<p class="err" id="cerr" role="alert"></p>
+<button class="btn" id="cgo" type="submit">Palun helista</button>
+</form>
+<div id="cok" hidden><h3>Aitäh!</h3><p class="fs">Kaidi helistab Sulle peagi.</p></div>
+</div>
+<div class="fcard ch">
+<p class="chn">3</p><h3>Järgmised reisid</h3>
+<p class="fs">Seekord ei sobi? Jäta e-post ja kuuled esimesena.</p>
+<form id="fw" novalidate autocomplete="on">
+<div><label for="wn">Nimi</label><input id="wn" autocomplete="name" required></div>
+<div><label for="we">E-post</label><input id="we" type="email" inputmode="email" autocomplete="email" required></div>
+<div class="hp" aria-hidden="true"><label for="whp">Ära täida</label><input id="whp" tabindex="-1" autocomplete="off"></div>
+<p class="err" id="werr" role="alert"></p>
+<button class="btn btn2" id="wgo" type="submit">Jään ootenimekirja</button>
+</form>
+<div id="wok" hidden><h3>Aitäh!</h3><p class="fs">Oled ootenimekirjas.</p></div>
+</div>
+</div>
+<div class="dep fcard">
+<div><h3>Kindel, et tuled?</h3><p class="fs">Broneeri koht ettemaksuga 250 €.</p></div>
+<a class="btn" id="dep" href="#" data-href="DEPOSIT_URL">Broneeri koht · 250 €</a>
+</div>
+</div></section>
+
+<section class="sec alt close"><div class="wrap">
+<p class="name big" style="font-size:clamp(34px,4vw,48px);color:var(--plum)">Bali ootab.</p>
+<p style="margin-top:6px;color:var(--mut)">Ja meie ka.</p>
+<p style="margin-top:6px;color:var(--mut)">Vabadus valida. Rõõm avastada. Aeg elada.</p>
+<p style="margin-top:6px;color:var(--mut)">Kaidi ja Hendrik</p>
+</div></section>
+</main>
+<footer class="ft"><span class="fb"><img src="https://kaidikarilaid.com/assets/sym-gold-email-dark.gif" alt="" width="28" height="28">Floreo</span><span>© 2026 Floreo · Kaidi Karilaid &amp; Hendrik Oviir · <a href="/tingimused.html">Tingimused</a></span></footer>
+
+<script>
+(function(){
+var R="https://script.google.com/macros/s/AKfycbzMiAnvUs-WQsE-cfSAFlNbcv0nwto0u8tTTS5JAAIDqrxYnxz--lGFgcg1o_6rDcdleQ/exec";
+var SF_CALL="https://sendfox.com/form/1yg70y/1rgndv", SF_WAIT="https://sendfox.com/form/1yg70y/1yxojw", DEPOSIT_URL="https://buy.stripe.com/3cI00j8lucIl6ej9Ya2kw0A";
+var $=function(x){return document.getElementById(x)},px=window.px||function(){};
+var m=location.search.match(/[?&](?:src|utm_source)=([\w-]{1,30})/),SRC=m?m[1]:"";
+var KAN="bali"+(SRC?"-"+SRC:"");
+function send(rec){rec.consent=new Date().toISOString();rec.sex="";rec.src=KAN;rec.Tunnel="Bali-01-27";rec["FB grupp"]="Pole kutsutud";
+ try{fetch(R,{method:"POST",mode:"no-cors",keepalive:true,headers:{"Content-Type":"text/plain"},body:JSON.stringify(rec)})}catch(x){}}
+function sf(url,n,e){if(!url||!e)return;try{var fd=new URLSearchParams();fd.append("first_name",n.split(" ")[0]);fd.append("email",e);fetch(url,{method:"POST",mode:"no-cors",keepalive:true,body:fd})}catch(x){}}
+$("wa").addEventListener("click",function(){px("track","Lead",{content_name:"bali-wa"});px("track","Contact");(function(){var em="";try{em=sessionStorage.getItem("bali_e")||""}catch(x){}if(em)send({name:sessionStorage.getItem("bali_n")||"",email:em,phone:"",offer:"Bali · WhatsApp"})})()});
+$("fc").addEventListener("submit",function(ev){ev.preventDefault();var n=$("cn").value.trim(),t=$("ct").value.trim(),w=$("cw").value.trim();
+ if(!n){$("cerr").textContent="Sisesta nimi.";$("cn").focus();return}
+ if(t.replace(/\D/g,"").length<7){$("cerr").textContent="Sisesta telefon.";$("ct").focus();return}
+ $("cerr").textContent="";if(!$("chp").value){px("track","Lead",{content_name:"bali-helista"});var em="";try{em=sessionStorage.getItem("bali_e")||""}catch(x){}send({name:n,email:em,phone:t,offer:"Bali · helista"+(w?" · "+w:"")});sf(SF_CALL,n,em)}
+ $("fc").hidden=true;$("cok").hidden=false});
+$("fw").addEventListener("submit",function(ev){ev.preventDefault();var n=$("wn").value.trim(),e=$("we").value.trim();
+ if(!n){$("werr").textContent="Sisesta nimi.";$("wn").focus();return}
+ if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(e)){$("werr").textContent="Sisesta korrektne e-post.";$("we").focus();return}
+ $("werr").textContent="";if(!$("whp").value){px("track","Lead",{content_name:"bali-ootenimekiri"});send({name:n,email:e,phone:"",offer:"Bali · ootenimekiri"});sf(SF_WAIT,n,e)}
+ $("fw").hidden=true;$("wok").hidden=false});
+var d=$("dep");if(DEPOSIT_URL){var q="?client_reference_id="+encodeURIComponent(KAN),em2="";try{em2=sessionStorage.getItem("bali_e")||""}catch(x){}if(em2)q+="&prefilled_email="+encodeURIComponent(em2);d.href=DEPOSIT_URL+q}else{d.style.opacity=".55";d.style.pointerEvents="none"}
+d.addEventListener("click",function(){px("track","InitiateCheckout",{value:250,currency:"EUR"})});
+try{px("track","ViewContent")}catch(x){}
+var b=document.getElementById("boot");if(b)b.remove();
+})();
+</script>
+</body></html>
