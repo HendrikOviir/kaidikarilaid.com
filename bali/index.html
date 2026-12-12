@@ -129,16 +129,37 @@ h2{color:var(--plum)}
 .ft{background:#0b2630!important;color:rgba(255,248,236,.75)!important;border:0!important}.ft .fb{color:#fff8ec!important}.ft a{color:var(--sun1)!important}
 @media(max-width:700px){.hero2{min-height:min(78vh,640px);background-position:40% 50%;padding-bottom:44px}.hero2 h1{font-size:36px}}
 @media(min-width:901px){.hero2{justify-content:flex-end;text-align:left;align-items:center;padding:0 6vw 0 0;background-position:72% 55%}.hero2 .in{max-width:min(640px,50vw)}.hero2 h1{font-size:clamp(40px,4.6vw,66px)}.hero2 .sub{margin:0}.hero2:before{background:linear-gradient(90deg,rgba(11,38,48,0) 30%,rgba(11,38,48,.55) 62%,rgba(11,38,48,.75) 100%),linear-gradient(180deg,rgba(11,38,48,0) 70%,#0b2630 100%)}}
+</style><style>
+/* hero video + popup (12.12) */
+.hero2.hv{min-height:100svh;align-items:center;padding:40px 20px}
+.hv .in{display:flex;flex-direction:column;align-items:center;gap:0;width:100%}
+.hv h1{margin-bottom:14px}
+.hv .sub{margin:0 auto 22px}
+.hv .vid{width:100%;max-width:720px;margin:0 0 22px}
+.hv .cta{min-width:280px;font-size:18px;padding:18px 34px}
+.mdl{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;padding:18px}
+.mdl[hidden]{display:none}
+.mbg{position:absolute;inset:0;background:rgba(6,22,28,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.mbox{position:relative;width:100%;max-width:440px;max-height:calc(100svh - 36px);overflow:auto;animation:mIn .28s ease-out}
+.mx{position:absolute;top:10px;right:12px;width:38px;height:38px;border:0;border-radius:50%;background:rgba(43,18,51,.07);color:var(--plum);font-size:24px;line-height:1;cursor:pointer}
+@keyframes mIn{from{opacity:0;transform:translateY(16px) scale(.98)}to{opacity:1;transform:none}}
+@media (max-width:899px){.hero2.hv{min-height:100svh;padding:28px 16px 32px;align-items:flex-end;background-position:30% 30%}
+.hv h1{font-size:32px}.hv .sub{font-size:15px;margin-bottom:16px}.hv .vid{margin-bottom:16px}.hv .cta{width:100%}}
+@media (min-width:900px){.hero2.hv{padding:40px 5vw 40px 0}.hv .in{align-items:flex-start;max-width:min(620px,48vw)}.hv h1{font-size:clamp(34px,3.4vw,52px)}.hv .sub{margin:0 0 22px;font-size:17px}}
 </style></head>
 <body>
 
-<header class="hero2"><div class="in"><p class="kick">Bali reis · Täielikult elus</p><h1>12 päeva avastamist, vabadust ja elurõõmu</h1><p class="sub">Mitte ekskursioon, kus tuleb kõik kohad läbi käia. Ühine teekond: ookean, troopiline loodus, uued paigad ja aega iseendale.</p></div></header>
+<header class="hero2 hv"><div class="in">
+<p class="kick">Bali reis · Täielikult elus</p>
+<h1>12 päeva avastamist, vabadust ja elurõõmu</h1>
+<p class="sub">Mitte ekskursioon, kus tuleb kõik kohad läbi käia. Ühine teekond: ookean, troopiline loodus, uued paigad ja aega iseendale.</p>
+<div class="vid" role="img" aria-label="Bali" id="video"></div>
+<button class="btn cta" id="open" type="button">Jäta oma andmed</button>
+</div></header>
 
-<section class="sec dark"><div class="w wide"><div class="cols">
-<div class="vid" role="img" aria-label="Kaidi" id="video"></div>
-<div class="fcard">
+<div class="mdl" id="mdl" hidden><div class="mbg" data-x></div><div class="fcard mbox" role="dialog" aria-modal="true" aria-labelledby="mh"><button class="mx" type="button" aria-label="Sulge" data-x>&times;</button>
 <p class="when">Kaidi ja Hendrikuga · Bali · 19.–30. jaanuar 2027</p>
-<h2>Tunned kutset? Jäta oma andmed</h2>
+<h2 id="mh">Tunned kutset? Jäta oma andmed</h2>
 <form id="f" novalidate autocomplete="on">
 <div><label for="n">Nimi</label><input id="n" name="Nimi" autocomplete="name" required></div>
 <div><label for="e">E-post</label><input id="e" name="Email" type="email" inputmode="email" autocomplete="email" required></div>
@@ -148,8 +169,7 @@ h2{color:var(--plum)}
 <button class="btn" id="go" type="submit">Saadan oma andmed</button>
 </form>
 <div id="ok" hidden><h3 id="okh"></h3><p>Sinu andmed on kirjas.</p><a class="btn" href="info.html">Vaata videot reisist</a></div>
-</div>
-</div></div></section>
+</div></div>
 
 
 <footer class="ft"><span class="fb">Floreo · Ma õitsen</span><img class="fl" src="https://kaidikarilaid.com/assets/sym-gold-email-dark.gif" alt="Floreo" width="44" height="44"><a href="/tingimused.html">Tingimused</a></footer>
@@ -182,4 +202,9 @@ $("f").addEventListener("submit",function(ev){ev.preventDefault();
 document.getElementById("boot").remove();
 })();
 </script>
+<script>(function(){var m=document.getElementById("mdl"),o=document.getElementById("open");
+function op(){m.hidden=false;document.body.style.overflow="hidden";setTimeout(function(){var n=document.getElementById("n");if(n)n.focus()},60);try{window.px&&px("track","ViewContent",{content_name:"bali-form"})}catch(e){}}
+function cl(){m.hidden=true;document.body.style.overflow="";o.focus()}
+o.addEventListener("click",op);m.addEventListener("click",function(e){if(e.target.hasAttribute("data-x"))cl()});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!m.hidden)cl()})})();</script>
 </body></html>
