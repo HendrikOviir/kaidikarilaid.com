@@ -144,4 +144,8 @@ $("go").onclick=function(){var n=$("n").value.trim(),e=$("e").value.trim(),t=$("
 </script>
 <footer class="ft"><span class="fb">Floreo - Ma õitsen</span><span class="fl"><a href="https://elukompass.github.io/tingimused.html#privaatsus">Privaatsus</a><span>·</span><a href="mailto:kaidi@kaidikarilaid.com">Kontakt</a></span></footer><script src="https://elukompass.github.io/assets/kontakt.js"></script>
 <style id="phone-5-12">html body .ft a{display:inline-flex;align-items:center;min-height:44px;padding:0 8px}html body .cons,html body .pick2 label{min-height:44px;align-items:center}@media(max-width:480px){html body .btn{max-width:100%;white-space:normal;text-align:center;padding-left:18px;padding-right:18px}}</style>
+<script id="ph-identify-2012">/* 20.12: tie checkout clicks to a person — identify by email on form send */
+(function(){var done=0;function go(root){if(done||!window.posthog||!posthog.identify)return;var e=(root||document).querySelector('input[type=email],input[name=email]');var v=e&&e.value&&e.value.trim().toLowerCase();if(!v||v.indexOf('@')<1)return;var n=(root||document).querySelector('input[name=name],input[name=nimi],input[autocomplete=name]');try{posthog.identify(v,{email:v,name:n&&n.value||undefined});done=1}catch(x){}}
+document.addEventListener('submit',function(ev){go(ev.target)},true);
+document.addEventListener('click',function(ev){var b=ev.target.closest&&ev.target.closest('button,[type=submit]');if(b)go(b.closest('form')||document)},true);})();</script>
 </body></html>
