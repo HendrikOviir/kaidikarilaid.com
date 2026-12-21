@@ -180,6 +180,14 @@ $("send").onclick = () => {
     goal: val("f-goal"), life: val("f-life"), pain: val("f-pain"), now: +$("r-now").value, want: +$("r-want").value, gap: val("f-gap"),
     time: +$("r-time").value, energy: +$("r-energy").value, drain: val("f-drain"), people: +$("r-people").value, money,
     will: +$("r-will").value, ready: val("f-ready"), website: val("r-hp") };
+  // 21.12 tier routing (Sihi): money (c-money) + will (r-will) + clear goal/pain (gap + text). TOP needs all three, LOW = no money + low will, rest MIDDLE.
+  const tierOf = d => { const dist = Math.max(0, d.want - d.now), txt = s => (s || "").length >= 15;
+    const clear = (txt(d.goal) ? 1 : 0) + (txt(d.pain) || txt(d.gap) ? 1 : 0) + (dist >= 3 ? 1 : 0);
+    const mPts = d.money === "jah" ? 3 : d.money === "umber" ? 1 : 0, wPts = d.will >= 9 ? 4 : d.will >= 7 ? 3 : d.will >= 5 ? 2 : d.will >= 3 ? 1 : 0;
+    const score = Math.max(1, mPts + wPts + clear);
+    const tier = d.money === "jah" && d.will >= 7 && clear >= 2 ? "top" : d.money === "ei" && d.will <= 4 ? "low" : "middle";
+    return { tier, score }; };
+  const tr = tierOf(data); data.tier = tr.tier; data.score = tr.score;
   if (SEND_LIVE) { try { fetch(ENDPOINT, { method: "POST", mode: "no-cors", keepalive: true, headers: { "Content-Type": "text/plain" }, body: JSON.stringify(data) }); } catch (e) {} }
   const AREA = { vaim: "Vaim", keha: "Keha", suhted: "Suhted", raha: "Raha ja karjäär" }, MONEY = { jah: "Jah, vahendid on olemas", umber: "On, kuid piiratud hulgal", ei: "Praegu mitte" };
   const rows = [["Fookus", AREA[area]], ["Siht", data.goal, "goal"], ["Elu siis", data.life], ["Kõige raskem praegu", data.pain],
@@ -198,6 +206,11 @@ $("send").onclick = () => {
   $("s-dist").textContent = data.now + " → " + data.want; $("s-en").textContent = data.energy + "/10"; $("s-will").textContent = data.will + "/10";
   $("more").onclick = () => { const h = $("sum").hidden; $("sum").hidden = !h; $("more").textContent = h ? "Peida ▴" : "Kõik vastused ▾"; };
   $("wa-note").textContent = "Avaneb WhatsApp, kus saad kokkuvõtte " + (men ? "Hendrikuga" : "Kaidiga") + " ühe klikiga jagada."; $("wa-note").hidden = false; show(5);
+  if (!men) { const src = "?src=s2s5", wa = $("wa"); wa.dataset.tier = data.tier;
+    if (data.tier === "top") { wa.href = "https://kaidikarilaid.com/kalender/" + src; wa.textContent = "Broneeri aeg Kaidiga";
+      $("lead").textContent = "Järgmine samm: vali Sulle sobiv aeg Kaidiga rääkimiseks."; $("wa-note").textContent = "Avaneb Kaidi kalender, kus saad aja valida."; }
+    else if (data.tier === "low") { wa.href = "https://www.facebook.com/groups/ruuum" + src; wa.textContent = "Liitu RUUM grupiga";
+      $("lead").textContent = "Järgmine samm: liitu RUUM grupiga."; $("wa-note").textContent = "Avaneb Facebooki grupp RUUM."; } }
 };
 show(0);
 </script></body></html>
