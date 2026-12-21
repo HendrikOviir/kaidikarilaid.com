@@ -146,9 +146,9 @@ textarea{min-height:48px}
 </main>
 <script src="a/sym-pro.js" defer></script>
 <script>
-// Answers go to the Floreo sheet once the Apps Script knows kind "s25" (tab "S2-S5 vastused"). Until then SEND_LIVE stays false.
+// Answers go to the Floreo sheet, tab "S2-S5 vastused" (Apps Script kind "s25"; never Opt-in, SendFox or Brevo).
 const ENDPOINT = "https://script.google.com/macros/s/AKfycbzMiAnvUs-WQsE-cfSAFlNbcv0nwto0u8tTTS5JAAIDqrxYnxz--lGFgcg1o_6rDcdleQ/exec";
-const SEND_LIVE = false; // J: set true before going live
+const SEND_LIVE = true; // 21.12: receiver v26 knows kind "s25" -> tab "S2-S5 vastused"
 const $ = id => document.getElementById(id), val = id => $(id).value.trim();
 const emailOk = s => /^[^\s@]{1,64}@[^\s@]{1,190}\.[a-z]{2,24}$/i.test(s);
 const HEAD = [
