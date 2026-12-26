@@ -144,22 +144,23 @@ $("go").onclick=function(){var n=$("n").value.trim(),e=$("e").value.trim(),t=$("
 </script>
 <footer class="ft"><span class="fb">Floreo - Ma õitsen</span><span class="fl"><a href="https://elukompass.github.io/tingimused.html#privaatsus">Privaatsus</a><span>·</span><a href="mailto:kaidi@kaidikarilaid.com">Kontakt</a></span></footer><script src="https://elukompass.github.io/assets/kontakt.js"></script>
 <style id="phone-5-12">html body .ft a{display:inline-flex;align-items:center;min-height:44px;padding:0 8px}html body .cons,html body .pick2 label{min-height:44px;align-items:center}@media(max-width:480px){html body .btn{max-width:100%;white-space:normal;text-align:center;padding-left:18px;padding-right:18px}}</style>
-<script id="telchk">/* tel-check v1 (27.12.2026): stops made-up phone numbers before any of our forms sends. Source: tools/tel-check, put into pages by apply.py */
+<script id="telchk">/* tel-check v2 (27.12.2026): stops made-up phone numbers before any of our forms sends. Source: tools/tel-check, put into pages by apply.py */
 (function(){
-  // '' = fine, 'cc' = country code missing, 'bad' = cannot be a real number
+  // '' = fine, 'cc' = country code missing, 'odd' = strange length, 'bad' = made up. Only 'bad' is a wall; 'cc' and 'odd' warn once, the same number passes the second time
   function check(v){
     v=String(v||"").trim();if(!v)return"";
     if(/[a-zõäöü]/i.test(v))return"bad";
     var plus=/^\s*(\+|00)/.test(v),d=v.replace(/\D/g,"");if(/^00/.test(v.replace(/\s/g,"")))d=d.slice(2);
     if(!plus&&/^372\d{7,8}$/.test(d)){plus=true}
     var ee=!plus||/^372/.test(d),n=plus?(ee?d.slice(3):d):d;
+    if(fake(n))return"bad";
     if(ee&&n.charAt(0)==="0"&&n.length<9)n=n.replace(/^0+/,"");
     if(fake(n))return"bad";
     if(ee&&(/^5\d{6,7}$/.test(n)||/^8[1-4]\d{5,6}$/.test(n)||/^(3[2-9]|4[3-8]|6\d|7[1-9]|88)\d{5}$/.test(n)))return"";
-    if(plus&&!/^372/.test(d))return d.length>=8&&d.length<=15?"":"bad";
+    if(plus&&!/^372/.test(d))return d.length>=8&&d.length<=15?"":"odd";
     if(!plus&&/^(358|46|47|45|49|44|371|370|353|34|33|39|41|43|31|32|48|61|1)\d{7,12}$/.test(d)&&d.length>=10)return"";
     if(!plus&&d.length>=9&&d.length<=12)return"cc";
-    return"bad";
+    return d.length>=6?"odd":"bad";
   }
   function fake(n){
     if(/^(\d)\1+$/.test(n)||/^\d(\d)\1{5,}$/.test(n)||/(\d)\1{6,}/.test(n))return true;     // 5555555, 50000000
@@ -168,20 +169,20 @@ $("go").onclick=function(){var n=$("n").value.trim(),e=$("e").value.trim(),t=$("
   }
   var SEND="#go,#send,#r-call-send,#r-send,[type=submit]",
       en=(document.documentElement.lang||"").slice(0,2)==="en",
-      T=en?{bad:"This number doesn't look right. Please check it, so we can reach you.",cc:"Please add your country code, for example +358."}
-          :{bad:"See number ei tundu õige. Kontrolli see üle, et saaksime Sinuga ühendust.",cc:"Kui see ei ole Eesti number, lisa ette riigikood, näiteks +358."};
+      T=en?{bad:"This number doesn't look right. Please check it, so we can reach you.",odd:"Please check this number once more, so we can reach you.",cc:"Please add your country code, for example +358."}
+          :{bad:"See number ei tundu õige. Kontrolli see üle, et saaksime Sinuga ühendust.",odd:"Palun vaata see number veel korra üle, et saaksime Sinuga ühendust.",cc:"Kui see ei ole Eesti number, lisa ette riigikood, näiteks +358."};
   function css(){if(document.getElementById("telck"))return;var s=document.createElement("style");s.id="telck";
     s.textContent=".tel-bad{outline:2px solid #e0533f!important;outline-offset:1px;animation:telsh .38s}.tel-msg{display:block;margin:7px 2px 9px;padding:9px 13px;border-radius:11px;background:#b8392c;color:#fff4f1;font-size:15px;line-height:1.4;font-weight:600;text-align:left}@keyframes telsh{20%,60%{transform:translateX(-7px)}40%,80%{transform:translateX(7px)}}@media(prefers-reduced-motion:reduce){.tel-bad{animation:none}}";document.head.appendChild(s)}
   function msg(i,t){css();var m=i.__tm;if(!t){i.classList.remove("tel-bad");i.removeAttribute("aria-invalid");if(m)m.remove();i.__tm=null;return}
     if(!m){m=i.__tm=document.createElement("span");m.className="tel-msg";m.setAttribute("role","alert");i.insertAdjacentElement("afterend",m)}
     m.textContent=t;i.setAttribute("aria-invalid","true");i.classList.remove("tel-bad");void i.offsetWidth;i.classList.add("tel-bad")}
   function seen(i){return i.offsetParent!==null&&!i.disabled}
-  function stop(ev,root){var a=(root||document).querySelectorAll("input[type=tel]");for(var k=0;k<a.length;k++){var r=seen(a[k])?check(a[k].value):"";
+  function stop(ev,root){var a=(root||document).querySelectorAll("input[type=tel]");for(var k=0;k<a.length;k++){var r=seen(a[k])?check(a[k].value):"";if(r&&r!=="bad"){if(a[k].__told===a[k].value)r="";else a[k].__told=a[k].value}
       if(!r&&a[k].__tm)msg(a[k],"");
       if(r){ev.preventDefault();ev.stopImmediatePropagation();msg(a[k],T[r]);a[k].focus();try{window.posthog&&posthog.capture&&posthog.capture("phone_blocked",{why:r})}catch(x){}return true}}}
   document.addEventListener("click",function(ev){var b=ev.target&&ev.target.closest&&ev.target.closest(SEND);if(b)stop(ev,b.form||(b.closest&&b.closest("form")))},true);
   document.addEventListener("submit",function(ev){stop(ev,ev.target)},true);
-  document.addEventListener("focusout",function(ev){var i=ev.target;if(i&&i.type==="tel"){var r=check(i.value);msg(i,r?T[r]:"")}},true);
+  document.addEventListener("focusout",function(ev){var i=ev.target;if(i&&i.type==="tel"){var r=check(i.value);if(i.__told===i.value&&r!=="bad")r="";msg(i,r?T[r]:"")}},true);
   document.addEventListener("input",function(ev){var i=ev.target;if(i&&i.type==="tel"&&i.__tm&&!check(i.value))msg(i,"")},true);
   window.telCheck=check;
 })();</script>
