@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="et"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="dark">
+<title>Kaidi tekst · Kergus ja rõõm</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;background:#0b0a08;color:#e9e2d3;font:400 17px/1.45 -apple-system,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+.note{max-width:720px;margin:0 auto;padding:20px 20px 0;color:#c9b27a;font-size:16px}
+main{max-width:720px;margin:0 auto;padding:34vh 20px 60vh;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.l{font-size:clamp(28px,7.6vw,46px);line-height:1.34;margin:0 0 1.1em;opacity:.34;transition:opacity .3s}.l p{margin:0 0 .25em}
+.l.on{opacity:1;color:#fbf0d2;border-left:4px solid #e0b043;margin-left:-16px;padding-left:12px}
+.bar{position:fixed;left:0;right:0;bottom:0;display:flex;gap:8px;justify-content:center;align-items:center;padding:12px 10px calc(12px + env(safe-area-inset-bottom));background:rgba(11,10,8,.94);border-top:1px solid #3a3122}
+button{font:600 17px -apple-system,system-ui,sans-serif;min-height:48px;min-width:48px;padding:0 12px;white-space:nowrap;flex:0 0 auto;border-radius:14px;border:1px solid #5a4a26;background:#17140e;color:#f0cb74}
+#go{min-width:88px;background:linear-gradient(180deg,#f7d67a,#d4952a);color:#000;border:0}
+#v{min-width:52px;text-align:center;font-variant-numeric:tabular-nums}
+</style></head><body>
+<p class="note">Salvestamine: loe tekst järjest otsast lõpuni. Kui eksid, pole midagi: tee paus ja korda seda rida.<br>Puuduta teksti, et minna rida tagasi.</p>
+<main id="m"></main>
+<div class="bar"><button id="back" aria-label="Rida tagasi">↑ Tagasi</button><button id="go">Alusta</button><button id="s" aria-label="Aeglasemalt">−</button><span id="v">100%</span><button id="f" aria-label="Kiiremini">+</button></div>
+<script>
+var L=[{"p": ["Kas Sa elad elu, mida Sa tahad,", "või elu, mille järgi Sind programmeeriti?"], "d": 7.11}, {"p": ["Enamik meist elab paraku programmeeritud elu."], "d": 3.93}, {"p": ["Ja see programm tuleb teistelt inimestelt,", "nii et see ei olegi meie elu."], "d": 7.11}, {"p": ["„Sind ei saa armastada.“"], "d": 3.02}, {"p": ["„Sa ei ole piisavalt tark.“"], "d": 3.47}, {"p": ["„Sa ei ole seda väärt.“"], "d": 3.47}, {"p": ["„Kes Sa õige oled?“"], "d": 3.02}, {"p": ["Alla seitsmeaastane laps lihtsalt salvestab.", "Ja ütleb: see olen mina."], "d": 5.75}, {"p": ["Sinu elu on Sinu alateadvuse programmide väljatrükk."], "d": 4.38}, {"p": ["Need mängivad 95% Sinu päevast."], "d": 3.47}, {"p": ["Ka mina otsisin aastaid õigeid vastuseid:", "õiget teed, õiget inimest, õiget hetke."], "d": 6.65}, {"p": ["Ja mida rohkem ma otsisin,", "seda kinnisemaks elu jäi."], "d": 5.29}, {"p": ["Kõik muutus siis, kui ma lõpetasin", "vastuste otsimise ja hakkasin küsima."], "d": 6.2}, {"p": ["Täna elan elu, mida ma poleks eales", "osanud võimalikuks pidada."], "d": 5.75}, {"p": ["Ärka üles.", "Võta oma küsimus tagasi."], "d": 3.93}, {"p": ["Kas Sa oled valmis elama küsimusena?"], "d": 3.93}, {"p": ["Küsimise varjatud saladused.", "Üks päev."], "d": 3.47}];
+var m=document.getElementById('m'),go=document.getElementById('go'),i=0,speed=1,run=false,done=0,last=0,lock=null;
+var el=L.map(function(x){var d=document.createElement('div');d.className='l';x.p.forEach(function(t){var p=document.createElement('p');p.textContent=t;d.appendChild(p)});m.appendChild(d);return d});
+function show(n){i=Math.max(0,Math.min(L.length-1,n));done=0;el.forEach(function(e,k){e.classList.toggle('on',k===i)});el[i].scrollIntoView({block:'center',behavior:'smooth'})}
+function set(on){run=on;go.textContent=on?'Paus':'Alusta';last=0;if(on){requestAnimationFrame(tick);if(navigator.wakeLock)navigator.wakeLock.request('screen').then(function(l){lock=l},function(){})}else if(lock){lock.release();lock=null}}
+function tick(ts){if(!run)return;if(last)done+=(ts-last)/1000*speed;last=ts;if(done>=L[i].d){if(i===L.length-1){set(false);return}show(i+1)}requestAnimationFrame(tick)}
+function spd(d){speed=Math.max(.5,Math.min(1.8,Math.round((speed+d)*10)/10));document.getElementById('v').textContent=Math.round(speed*100)+'%'}
+go.onclick=function(){if(!run&&i===L.length-1&&done>=L[i].d)show(0);set(!run)};
+document.getElementById('back').onclick=function(){show(i-1)};
+m.onclick=function(){show(i-1)};
+document.getElementById('s').onclick=function(){spd(-.1)};
+document.getElementById('f').onclick=function(){spd(.1)};
+el[0].classList.add('on');
+</script></body></html>

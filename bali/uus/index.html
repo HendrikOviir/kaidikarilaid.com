@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="et"><head>
+<!-- Meta Pixel (same dataset as Kompass/AI/Keha). Silent on localhost. Event: CompleteRegistration -->
+<script>
+(function(){var h=location.hostname;
+if(location.protocol==="file:"||h==="localhost"||h==="127.0.0.1"||/\.local$/.test(h)||/^192\.168\./.test(h)){window.fbq=function(){}}
+else{!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','587447591933718')}
+window.px=function(){try{fbq.apply(null,arguments)}catch(e){}};px('track','PageView')})();
+</script>
+<style id="boot">body{opacity:0}html{background:#f6f6f8}</style>
+<meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="light"><meta name="theme-color" content="#f6f6f8">
+<title>Bali reis · Täielikult elus · Kaidi ja Hendrikuga</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Marcellus&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="a/bali.css">
+<script>/* PostHog pageview (13.12) */(function(){var h=location.hostname;if(h==="localhost"||h==="127.0.0.1"||location.protocol==="file:"||window.posthog)return;!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once unregister identify reset get_distinct_id people.set people.set_once".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);posthog.init("phc_nYeFET3DW6aNxjxe8SU9pGXSGdHgKDZSk2PjH43KQELD",{api_host:"https://eu.i.posthog.com",autocapture:false,capture_pageview:true,persistence:"localStorage"});posthog.register({funnel:"bali",tunnel:"Bali-01-27"});})();</script>
+</head>
+<body>
+
+<header class="hero2 hv"><div class="in">
+<div class="symw" aria-hidden="true"><canvas id="sympro" data-speed="1.8" data-theme="gold"></canvas></div>
+<p class="kick">Bali reis · Täielikult elus</p>
+<h1>12 päeva avastamist, vabadust ja elurõõmu</h1>
+<p class="sub">Mitte ekskursioon, kus tuleb kõik kohad läbi käia. Ühine teekond: ookean, troopiline loodus, uued paigad ja aega iseendale.</p>
+<div class="vid" role="img" aria-label="Bali" id="video"></div>
+<p class="vnote"><mark class="taida">[[TÄIDA: avalehe video]]</mark></p>
+<button class="btn cta" id="open" type="button">Jäta oma andmed</button>
+<img class="photo" src="a/bali-hero-wide.jpg" alt="" width="2000" height="744">
+</div></header>
+
+<div class="mdl" id="mdl" hidden><div class="mbg" data-x></div><div class="fcard mbox" role="dialog" aria-modal="true" aria-labelledby="mh"><button class="mx" type="button" aria-label="Sulge" data-x>&times;</button>
+<p class="when">Kaidi ja Hendrikuga · Bali · 2.–13. veebruar 2027</p>
+<h2 id="mh">Tunned kutset? Jäta oma andmed</h2>
+<form id="f" novalidate autocomplete="on">
+<div><label for="n">Nimi</label><input id="n" name="Nimi" autocomplete="name" required></div>
+<div><label for="e">E-post</label><input id="e" name="Email" type="email" inputmode="email" autocomplete="email" required></div>
+<div><label for="t">Telefon</label><input id="t" name="Telefon" type="tel" inputmode="tel" autocomplete="tel"></div>
+<div class="hp" aria-hidden="true"><label for="hp">Ära täida</label><input id="hp" tabindex="-1" autocomplete="off"></div>
+<p class="err" id="err" role="alert"></p>
+<button class="btn" id="go" type="submit">Saadan oma andmed</button>
+</form>
+<div id="ok" hidden><h3 id="okh"></h3><p>Sinu andmed on kirjas. Vaata reisi lehte ja lepi Kaidiga kokku lühike jutuajamine.</p><a class="btn" id="next" href="info.html">Vaata reisi lehte</a></div>
+</div></div>
+
+
+<footer class="ft"><span class="fb">Floreo · Ma õitsen</span><img class="fl" src="https://kaidikarilaid.com/assets/sym-gold-email-dark.gif" alt="Floreo" width="44" height="44"><a href="tingimused.html">Tingimused</a></footer>
+<script>
+(function(){
+var LOCAL=location.protocol==="file:"||/^(localhost|127\.0\.0\.1|192\.168\..*)$/.test(location.hostname);
+var RECEIVER_URL="https://script.google.com/macros/s/AKfycbzMiAnvUs-WQsE-cfSAFlNbcv0nwto0u8tTTS5JAAIDqrxYnxz--lGFgcg1o_6rDcdleQ/exec";
+var SENDFOX_FORM_URL="https://sendfox.com/form/1yg70y/m78owd";
+var TUNNEL="Bali-01-27",VSL_PAGE="info.html";
+var $=function(x){return document.getElementById(x)},px=window.px||function(){};
+var m=location.search.match(/[?&](?:src|utm_source)=([\w-]{1,30})/),SRC=m?m[1]:"";
+var T0=Date.now();
+$("f").addEventListener("submit",function(ev){ev.preventDefault();
+ var n=$("n").value.trim(),e=$("e").value.trim(),t=$("t").value.trim(),err=$("err");
+ [$("n"),$("e")].forEach(function(x){x.classList.remove("bad")});
+ if(!n){$("n").classList.add("bad");err.textContent="Sisesta nimi.";$("n").focus();return}
+ if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(e)){$("e").classList.add("bad");err.textContent="Sisesta korrektne e-post.";$("e").focus();return}
+ err.textContent="";
+ var go=function(){location.href=VSL_PAGE+(SRC?"?src="+encodeURIComponent(SRC):"")};
+ if($("hp").value){go();return}
+ $("go").disabled=true;
+ px("track","CompleteRegistration");px("track","Lead");
+ var allikas="bali-01-27 \u00b7 "+(SRC||"otse");
+ var rec={name:n,email:e,phone:t,consent:new Date().toISOString(),sex:"",src:"bali"+(SRC?"-"+SRC:""),offer:"Bali · huvi",Tunnel:TUNNEL,"FB grupp":"Pole kutsutud"};
+ try{var a=JSON.parse(localStorage.getItem("bali-applications")||"[]");a.push(rec);localStorage.setItem("bali-applications",JSON.stringify(a))}catch(x){}
+ if(RECEIVER_URL&&!LOCAL){try{fetch(RECEIVER_URL,{method:"POST",mode:"no-cors",keepalive:true,headers:{"Content-Type":"text/plain"},body:JSON.stringify(rec)})}catch(x){}}
+ if(SENDFOX_FORM_URL&&!LOCAL){try{var fd=new URLSearchParams();fd.append("first_name",n.split(" ")[0]);fd.append("email",e);fetch(SENDFOX_FORM_URL,{method:"POST",mode:"no-cors",keepalive:true,body:fd})}catch(x){}}
+ try{sessionStorage.setItem("bali_n",n.split(" ")[0]);sessionStorage.setItem("bali_e",e)}catch(x){}
+ setTimeout(go,1200);
+});
+document.getElementById("boot").remove();
+})();
+</script>
+<script>(function(){var m=document.getElementById("mdl"),o=document.getElementById("open");
+function op(){m.hidden=false;document.body.style.overflow="hidden";setTimeout(function(){var n=document.getElementById("n");if(n)n.focus()},60);try{window.px&&px("track","ViewContent",{content_name:"bali-form"})}catch(e){}}
+function cl(){m.hidden=true;document.body.style.overflow="";o.focus()}
+o.addEventListener("click",op);m.addEventListener("click",function(e){if(e.target.hasAttribute("data-x"))cl()});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!m.hidden)cl()})})();</script>
+<script src="a/sym-pro.js" defer></script>
+<script id="telchk">/* tel-check v2 (27.12.2026): stops made-up phone numbers before any of our forms sends. Source: tools/tel-check, put into pages by apply.py */
+(function(){
+  // '' = fine, 'cc' = country code missing, 'odd' = strange length, 'bad' = made up. Only 'bad' is a wall; 'cc' and 'odd' warn once, the same number passes the second time
+  function check(v){
+    v=String(v||"").trim();if(!v)return"";
+    if(/[a-zõäöü]/i.test(v))return"bad";
+    var plus=/^\s*(\+|00)/.test(v),d=v.replace(/\D/g,"");if(/^00/.test(v.replace(/\s/g,"")))d=d.slice(2);
+    if(!plus&&/^372\d{7,8}$/.test(d)){plus=true}
+    var ee=!plus||/^372/.test(d),n=plus?(ee?d.slice(3):d):d;
+    if(fake(n))return"bad";
+    if(ee&&n.charAt(0)==="0"&&n.length<9)n=n.replace(/^0+/,"");
+    if(fake(n))return"bad";
+    if(ee&&(/^5\d{6,7}$/.test(n)||/^8[1-4]\d{5,6}$/.test(n)||/^(3[2-9]|4[3-8]|6\d|7[1-9]|88)\d{5}$/.test(n)))return"";
+    if(plus&&!/^372/.test(d))return d.length>=8&&d.length<=15?"":"odd";
+    if(!plus&&/^(358|46|47|45|49|44|371|370|353|34|33|39|41|43|31|32|48|61|1)\d{7,12}$/.test(d)&&d.length>=10)return"";
+    if(!plus&&d.length>=9&&d.length<=12)return"cc";
+    return d.length>=6?"odd":"bad";
+  }
+  function fake(n){
+    if(/^(\d)\1+$/.test(n)||/^\d(\d)\1{5,}$/.test(n)||/(\d)\1{6,}/.test(n))return true;     // 5555555, 50000000
+    if(/^(\d{0,2})(0?1234567|2345678|9876543|7654321)/.test(n))return true; // counting
+    return /^\d?(123456|654321)\d?$/.test(n)||/^(\d\d)\1{2,}\d?$/.test(n);                     // 5123456, 565656
+  }
+  var SEND="#go,#send,#r-call-send,#r-send,[type=submit]",
+      en=(document.documentElement.lang||"").slice(0,2)==="en",
+      T=en?{bad:"This number doesn't look right. Please check it, so we can reach you.",odd:"Please check this number once more, so we can reach you.",cc:"Please add your country code, for example +358."}
+          :{bad:"See number ei tundu õige. Kontrolli see üle, et saaksime Sinuga ühendust.",odd:"Palun vaata see number veel korra üle, et saaksime Sinuga ühendust.",cc:"Kui see ei ole Eesti number, lisa ette riigikood, näiteks +358."};
+  function css(){if(document.getElementById("telck"))return;var s=document.createElement("style");s.id="telck";
+    s.textContent=".tel-bad{outline:2px solid #e0533f!important;outline-offset:1px;animation:telsh .38s}.tel-msg{display:block;margin:7px 2px 9px;padding:9px 13px;border-radius:11px;background:#b8392c;color:#fff4f1;font-size:15px;line-height:1.4;font-weight:600;text-align:left}@keyframes telsh{20%,60%{transform:translateX(-7px)}40%,80%{transform:translateX(7px)}}@media(prefers-reduced-motion:reduce){.tel-bad{animation:none}}";document.head.appendChild(s)}
+  function msg(i,t){css();var m=i.__tm;if(!t){i.classList.remove("tel-bad");i.removeAttribute("aria-invalid");if(m)m.remove();i.__tm=null;return}
+    if(!m){m=i.__tm=document.createElement("span");m.className="tel-msg";m.setAttribute("role","alert");i.insertAdjacentElement("afterend",m)}
+    m.textContent=t;i.setAttribute("aria-invalid","true");i.classList.remove("tel-bad");void i.offsetWidth;i.classList.add("tel-bad")}
+  function seen(i){return i.offsetParent!==null&&!i.disabled}
+  function stop(ev,root){var a=(root||document).querySelectorAll("input[type=tel]");for(var k=0;k<a.length;k++){var r=seen(a[k])?check(a[k].value):"";if(r&&r!=="bad"){if(a[k].__told===a[k].value)r="";else a[k].__told=a[k].value}
+      if(!r&&a[k].__tm)msg(a[k],"");
+      if(r){ev.preventDefault();ev.stopImmediatePropagation();msg(a[k],T[r]);a[k].focus();try{window.posthog&&posthog.capture&&posthog.capture("phone_blocked",{why:r})}catch(x){}return true}}}
+  document.addEventListener("click",function(ev){var b=ev.target&&ev.target.closest&&ev.target.closest(SEND);if(b)stop(ev,b.form||(b.closest&&b.closest("form")))},true);
+  document.addEventListener("submit",function(ev){stop(ev,ev.target)},true);
+  document.addEventListener("focusout",function(ev){var i=ev.target;if(i&&i.type==="tel"){var r=check(i.value);if(i.__told===i.value&&r!=="bad")r="";msg(i,r?T[r]:"")}},true);
+  document.addEventListener("input",function(ev){var i=ev.target;if(i&&i.type==="tel"&&i.__tm&&!check(i.value))msg(i,"")},true);
+  window.telCheck=check;
+})();</script>
+</body></html>
