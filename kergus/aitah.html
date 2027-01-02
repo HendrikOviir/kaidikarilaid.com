@@ -297,7 +297,7 @@ body .wrap{padding-bottom:34px}
 .two{width:100%;margin:22px 0 10px}.two .vbox{margin:0 auto 18px}.two .lines{margin:0}.pg .ruum{color:#8f6612;font-weight:600}
 @media(min-width:960px){.pg{max-width:1120px!important;width:100%;box-sizing:border-box}.two{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:36px;align-items:center}.two .vbox{width:100%;margin:0}.two .lines li:last-child{margin-bottom:0}}
 </style>
-</head><body><canvas id="sand" aria-hidden="true" style="position:fixed;left:0;top:-80px;width:100vw;height:calc(100lvh + 160px);z-index:0;pointer-events:none"></canvas>
+<style>.pg .two.two{display:block;max-width:min(680px,calc(44svh*16/9));margin:22px auto 0}.pg .two .vbox{width:100%;margin:0}.pg .acts.acts{display:grid;justify-items:center;margin:0 auto!important;padding-top:28px;width:min(340px,100%)}.acts .btn{width:100%;box-sizing:border-box;margin:0;text-align:center}.acts .alt{margin:6px 0 16px;min-height:44px;display:flex;align-items:center}</style></head><body><canvas id="sand" aria-hidden="true" style="position:fixed;left:0;top:-80px;width:100vw;height:calc(100lvh + 160px);z-index:0;pointer-events:none"></canvas>
 <script id="sandjs">(function(){var c=document.getElementById("sand");if(!c)return;var x=c.getContext("2d"),dpr=Math.min(devicePixelRatio||1,2),W,H,P=[];
 function rs(){W=c.clientWidth;H=c.clientHeight;c.width=W*dpr;c.height=H*dpr;x.setTransform(dpr,0,0,dpr,0,0);var mob=W<700,N=Math.round(W*H/(mob?80:110));P=[];for(var i=0;i<N;i++)P.push({x:Math.random()*W,y:Math.random()*H,s:(Math.random()*.7+.8)*(mob?1.4:1.1),a:(Math.random()*.16+(mob?.22:.13))*(mob?.85:1),g:Math.random()<.18})}
 rs();addEventListener("resize",rs);var T=0,last=performance.now();
@@ -308,9 +308,8 @@ function f(now){var dt=Math.min(50,now-last)/16.7;last=now;T+=.006*dt;x.globalCo
 <h1>Aitäh, et valisid iseennast.</h1>
 <p class="sub">Su koht 23.&nbsp;jaanuaril on kindel. Kinnitus tuleb Su e-postile.</p>
 <div class="two"><div class="vbox"><video id="vid" playsinline preload="none" poster="a/vali-ennast-2.jpg"><source src="a/ty-kaidi.mp4" type="video/mp4"></video><button type="button" class="vplay" id="vplay" aria-label="Vaata Kaidi videot"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></button></div>
-<ul class="lines"><li>Pane päev kalendrisse<br><a class="btn" id="gcal" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=K%C3%BCsimise+varjatud+saladused&dates=20270123%2F20270124"><span class="shim">Lisa Google kalendrisse</span></a><a class="alt" id="ics" href="kergus.ics" download="kergus.ics">Lisa Apple / muu kalendrisse</a></li>
-<li>Küsimus? Kirjuta Kaidile<br><a class="btn" target="_blank" rel="noopener" href="https://wa.me/3725299119"><span class="shim">WhatsApp</span></a></li></ul></div>
-<p class="sub">Kõik vajalik tuleb kirjaga paar päeva enne. Seniks tule <a class="ruum" target="_blank" rel="noopener" href="https://www.facebook.com/groups/ruuum">Facebooki gruppi RUUM</a>.</p>
+</div>
+<div class="acts"><a class="btn" id="gcal" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=K%C3%BCsimise+varjatud+saladused&dates=20270123%2F20270124"><span class="shim">Lisa Google kalendrisse</span></a><a class="alt" id="ics" href="kergus.ics" download="kergus.ics">Apple või muu kalender</a><a class="btn" target="_blank" rel="noopener" href="https://www.facebook.com/groups/ruuum"><span class="shim">Tule Facebooki gruppi RUUM</span></a></div>
 </main>
 <script>
 (function(){
